@@ -1,0 +1,2534 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Wolfram 14.2' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       154,          7]
+NotebookDataLength[     99783,       2526]
+NotebookOptionsPosition[     93266,       2424]
+NotebookOutlinePosition[     93671,       2440]
+CellTagsIndexPosition[     93628,       2437]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+
+Cell[CellGroupData[{
+Cell[BoxData[{
+ RowBox[{"<<", "xAct`xTensor`"}], "\[IndentingNewLine]", 
+ RowBox[{"<<", "xAct`xCoba`"}]}], "Input",
+ CellLabel->"In[1]:=",ExpressionUUID->"0c7e1e04-50eb-1344-8f2f-65e01270a4cb"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData["\<\"------------------------------------------------------------\
+\"\>"], "Print",
+ CellChangeTimes->{3.9946756613610287`*^9, 3.9946757681502266`*^9, 
+  3.9946765447868786`*^9, 3.994676900395811*^9, 3.994677496318741*^9, 
+  3.9946781121783943`*^9},
+ CellLabel->
+  "During evaluation of \
+In[1]:=",ExpressionUUID->"3565e84d-012a-8a45-8f97-21b88223188d"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"Package xAct`xPerm`  version \"\>", 
+   "\[InvisibleSpace]", "\<\"1.2.4\"\>", "\[InvisibleSpace]", "\<\", \"\>", "\[InvisibleSpace]", 
+   RowBox[{"{", 
+    RowBox[{"2025", ",", "12", ",", "29"}], "}"}]}],
+  SequenceForm["Package xAct`xPerm`  version ", "1.2.4", ", ", {2025, 12, 29}],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.9946756613610287`*^9, 3.9946757681502266`*^9, 
+  3.9946765447868786`*^9, 3.994676900395811*^9, 3.994677496318741*^9, 
+  3.9946781121830273`*^9},
+ CellLabel->
+  "During evaluation of \
+In[1]:=",ExpressionUUID->"e36f45d2-2bba-4a4b-bbd8-59707e6d92e7"],
+
+Cell[BoxData["\<\"CopyRight (C) 2003-2026, Jose M. Martin-Garcia, under the \
+General Public License.\"\>"], "Print",
+ CellChangeTimes->{3.9946756613610287`*^9, 3.9946757681502266`*^9, 
+  3.9946765447868786`*^9, 3.994676900395811*^9, 3.994677496318741*^9, 
+  3.9946781121979885`*^9},
+ CellLabel->
+  "During evaluation of \
+In[1]:=",ExpressionUUID->"c70c4d09-bfab-b94f-9c33-fd2c0ecfa2b3"],
+
+Cell[BoxData["\<\"Connecting to external MinGW executable...\"\>"], "Print",
+ CellChangeTimes->{3.9946756613610287`*^9, 3.9946757681502266`*^9, 
+  3.9946765447868786`*^9, 3.994676900395811*^9, 3.994677496318741*^9, 
+  3.9946781123040733`*^9},
+ CellLabel->
+  "During evaluation of \
+In[1]:=",ExpressionUUID->"4b58a069-f56b-ab45-9175-f470a952daad"],
+
+Cell[BoxData["\<\"Connection established.\"\>"], "Print",
+ CellChangeTimes->{3.9946756613610287`*^9, 3.9946757681502266`*^9, 
+  3.9946765447868786`*^9, 3.994676900395811*^9, 3.994677496318741*^9, 
+  3.9946781124435444`*^9},
+ CellLabel->
+  "During evaluation of \
+In[1]:=",ExpressionUUID->"6eab98be-d7bc-0743-ad85-18298b1cab55"],
+
+Cell[BoxData["\<\"------------------------------------------------------------\
+\"\>"], "Print",
+ CellChangeTimes->{3.9946756613610287`*^9, 3.9946757681502266`*^9, 
+  3.9946765447868786`*^9, 3.994676900395811*^9, 3.994677496318741*^9, 
+  3.9946781124485245`*^9},
+ CellLabel->
+  "During evaluation of \
+In[1]:=",ExpressionUUID->"661237f1-dc3e-6f43-a14f-5ef8dfb286bd"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"Package xAct`xTensor` version \"\>", 
+   "\[InvisibleSpace]", "\<\"1.3.0\"\>", "\[InvisibleSpace]", "\<\", \"\>", "\[InvisibleSpace]", 
+   RowBox[{"{", 
+    RowBox[{"2025", ",", "12", ",", "29"}], "}"}]}],
+  SequenceForm[
+  "Package xAct`xTensor` version ", "1.3.0", ", ", {2025, 12, 29}],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.9946756613610287`*^9, 3.9946757681502266`*^9, 
+  3.9946765447868786`*^9, 3.994676900395811*^9, 3.994677496318741*^9, 
+  3.994678112451483*^9},
+ CellLabel->
+  "During evaluation of \
+In[1]:=",ExpressionUUID->"02435fc0-2b00-2241-b183-1f9a10aed627"],
+
+Cell[BoxData["\<\"CopyRight (C) 2002-2026, Jose M. Martin-Garcia, under the \
+General Public License.\"\>"], "Print",
+ CellChangeTimes->{3.9946756613610287`*^9, 3.9946757681502266`*^9, 
+  3.9946765447868786`*^9, 3.994676900395811*^9, 3.994677496318741*^9, 
+  3.9946781124555054`*^9},
+ CellLabel->
+  "During evaluation of \
+In[1]:=",ExpressionUUID->"7d586821-3c0c-ae41-89e9-d56dc80758ed"],
+
+Cell[BoxData["\<\"------------------------------------------------------------\
+\"\>"], "Print",
+ CellChangeTimes->{3.9946756613610287`*^9, 3.9946757681502266`*^9, 
+  3.9946765447868786`*^9, 3.994676900395811*^9, 3.994677496318741*^9, 
+  3.994678112491432*^9},
+ CellLabel->
+  "During evaluation of \
+In[1]:=",ExpressionUUID->"3629936c-58c5-4b4a-a15d-a136977468e1"],
+
+Cell[BoxData["\<\"These packages come with ABSOLUTELY NO WARRANTY; for \
+details type Disclaimer[]. This is free software, and you are welcome to \
+redistribute it under certain conditions. See the General Public License for \
+details.\"\>"], "Print",
+ CellChangeTimes->{3.9946756613610287`*^9, 3.9946757681502266`*^9, 
+  3.9946765447868786`*^9, 3.994676900395811*^9, 3.994677496318741*^9, 
+  3.9946781124973927`*^9},
+ CellLabel->
+  "During evaluation of \
+In[1]:=",ExpressionUUID->"7e03027b-986d-cf41-95df-e68780256785"],
+
+Cell[BoxData["\<\"------------------------------------------------------------\
+\"\>"], "Print",
+ CellChangeTimes->{3.9946756613610287`*^9, 3.9946757681502266`*^9, 
+  3.9946765447868786`*^9, 3.994676900395811*^9, 3.994677496318741*^9, 
+  3.994678112500353*^9},
+ CellLabel->
+  "During evaluation of \
+In[1]:=",ExpressionUUID->"2d9c9444-ee94-9c46-8f11-8c119ee0a98d"],
+
+Cell[BoxData["\<\"------------------------------------------------------------\
+\"\>"], "Print",
+ CellChangeTimes->{3.9946756613610287`*^9, 3.9946757681502266`*^9, 
+  3.9946765447868786`*^9, 3.994676900395811*^9, 3.994677496318741*^9, 
+  3.9946781127113037`*^9},
+ CellLabel->
+  "During evaluation of \
+In[1]:=",ExpressionUUID->"617fd382-6ca8-7249-924e-11150c3a8539"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"Package xAct`xCoba`  version \"\>", 
+   "\[InvisibleSpace]", "\<\"0.8.6\"\>", "\[InvisibleSpace]", "\<\", \"\>", "\[InvisibleSpace]", 
+   RowBox[{"{", 
+    RowBox[{"2021", ",", "2", ",", "28"}], "}"}]}],
+  SequenceForm["Package xAct`xCoba`  version ", "0.8.6", ", ", {2021, 2, 28}],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.9946756613610287`*^9, 3.9946757681502266`*^9, 
+  3.9946765447868786`*^9, 3.994676900395811*^9, 3.994677496318741*^9, 
+  3.994678112715292*^9},
+ CellLabel->
+  "During evaluation of \
+In[1]:=",ExpressionUUID->"80c2563d-bfd4-ca4f-9fc8-daa96ae3f4b2"],
+
+Cell[BoxData["\<\"CopyRight (C) 2005-2026, David Yllanes and Jose M. \
+Martin-Garcia, under the General Public License.\"\>"], "Print",
+ CellChangeTimes->{3.9946756613610287`*^9, 3.9946757681502266`*^9, 
+  3.9946765447868786`*^9, 3.994676900395811*^9, 3.994677496318741*^9, 
+  3.9946781127182846`*^9},
+ CellLabel->
+  "During evaluation of \
+In[1]:=",ExpressionUUID->"efc77f02-5e41-c645-aaaf-0c66128b43b5"],
+
+Cell[BoxData["\<\"------------------------------------------------------------\
+\"\>"], "Print",
+ CellChangeTimes->{3.9946756613610287`*^9, 3.9946757681502266`*^9, 
+  3.9946765447868786`*^9, 3.994676900395811*^9, 3.994677496318741*^9, 
+  3.994678112754225*^9},
+ CellLabel->
+  "During evaluation of \
+In[1]:=",ExpressionUUID->"9d88ad0f-7016-354e-934e-7e8904e7539f"],
+
+Cell[BoxData["\<\"These packages come with ABSOLUTELY NO WARRANTY; for \
+details type Disclaimer[]. This is free software, and you are welcome to \
+redistribute it under certain conditions. See the General Public License for \
+details.\"\>"], "Print",
+ CellChangeTimes->{3.9946756613610287`*^9, 3.9946757681502266`*^9, 
+  3.9946765447868786`*^9, 3.994676900395811*^9, 3.994677496318741*^9, 
+  3.994678112757183*^9},
+ CellLabel->
+  "During evaluation of \
+In[1]:=",ExpressionUUID->"ceb3735e-aef1-164b-a9e5-46086f68234b"],
+
+Cell[BoxData["\<\"------------------------------------------------------------\
+\"\>"], "Print",
+ CellChangeTimes->{3.9946756613610287`*^9, 3.9946757681502266`*^9, 
+  3.9946765447868786`*^9, 3.994676900395811*^9, 3.994677496318741*^9, 
+  3.9946781127612057`*^9},
+ CellLabel->
+  "During evaluation of \
+In[1]:=",ExpressionUUID->"2884d62b-dad2-7445-bc58-987b04f7ef2a"]
+}, Open  ]]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[{
+ RowBox[{
+  RowBox[{"DefManifold", "[", 
+   RowBox[{"M", ",", "4", ",", 
+    RowBox[{"{", 
+     RowBox[{"a", ",", "b", ",", "c", ",", "d", ",", "e", ",", "f"}], "}"}]}],
+    "]"}], ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"DefChart", "[", 
+   RowBox[{"sc", ",", "M", ",", 
+    RowBox[{"{", 
+     RowBox[{"0", ",", "1", ",", "2", ",", "3"}], "}"}], ",", 
+    RowBox[{"{", 
+     RowBox[{
+      RowBox[{"t", "[", "]"}], ",", 
+      RowBox[{"r", "[", "]"}], ",", 
+      RowBox[{"\[Theta]", "[", "]"}], ",", 
+      RowBox[{"\[Phi]", "[", "]"}]}], "}"}]}], "]"}], ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"sc", "/:", 
+   RowBox[{"CIndexForm", "[", 
+    RowBox[{"0", ",", "sc"}], "]"}], "=", "\"\<t\>\""}], ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"sc", "/:", 
+   RowBox[{"CIndexForm", "[", 
+    RowBox[{"1", ",", "sc"}], "]"}], "=", "\"\<r\>\""}], ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"sc", "/:", 
+   RowBox[{"CIndexForm", "[", 
+    RowBox[{"2", ",", "sc"}], "]"}], "=", "\"\<\[Theta]\>\""}], ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"sc", "/:", 
+   RowBox[{"CIndexForm", "[", 
+    RowBox[{"3", ",", "sc"}], "]"}], "=", "\"\<\[Phi]\>\""}], ";"}]}], "Input",
+ CellChangeTimes->{{3.9946756745948887`*^9, 3.9946756844543133`*^9}, {
+  3.994675733338087*^9, 3.9946757402985897`*^9}},
+ CellLabel->"In[3]:=",ExpressionUUID->"1142b8c0-2191-8a46-b32f-e0c0d4f6bb35"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"** \"\>", "\[InvisibleSpace]", "DefManifold", 
+   "\[InvisibleSpace]", "\<\": Defining \"\>", 
+   "\[InvisibleSpace]", "\<\"manifold \"\>", "\[InvisibleSpace]", "M", 
+   "\[InvisibleSpace]", "\<\". \"\>", "\[InvisibleSpace]", "\<\"\"\>"}],
+  SequenceForm[
+  "** ", xAct`xTensor`DefManifold, ": Defining ", "manifold ", $CellContext`M,
+    ". ", ""],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.9946756977559795`*^9, 3.9946757745514164`*^9, 
+  3.994676558811739*^9, 3.9946769134390926`*^9, 3.9946775010813236`*^9, 
+  3.9946781211597157`*^9},
+ CellLabel->
+  "During evaluation of \
+In[3]:=",ExpressionUUID->"a75a1ece-c170-a040-af82-5f40ce196cc9"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"** \"\>", "\[InvisibleSpace]", "DefVBundle", 
+   "\[InvisibleSpace]", "\<\": Defining \"\>", 
+   "\[InvisibleSpace]", "\<\"vbundle \"\>", "\[InvisibleSpace]", "TangentM", 
+   "\[InvisibleSpace]", "\<\". \"\>", "\[InvisibleSpace]", "\<\"\"\>"}],
+  SequenceForm[
+  "** ", xAct`xTensor`DefVBundle, ": Defining ", 
+   "vbundle ", $CellContext`TangentM, ". ", ""],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.9946756977559795`*^9, 3.9946757745514164`*^9, 
+  3.994676558811739*^9, 3.9946769134390926`*^9, 3.9946775010813236`*^9, 
+  3.994678121180628*^9},
+ CellLabel->
+  "During evaluation of \
+In[3]:=",ExpressionUUID->"d2f672f1-3c67-d341-b637-080c3a107df4"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"** \"\>", "\[InvisibleSpace]", "DefChart", 
+   "\[InvisibleSpace]", "\<\": Defining \"\>", 
+   "\[InvisibleSpace]", "\<\"chart \"\>", "\[InvisibleSpace]", "sc", 
+   "\[InvisibleSpace]", "\<\". \"\>", "\[InvisibleSpace]", "\<\"\"\>"}],
+  SequenceForm[
+  "** ", xAct`xCoba`DefChart, ": Defining ", "chart ", $CellContext`sc, ". ", 
+   ""],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.9946756977559795`*^9, 3.9946757745514164`*^9, 
+  3.994676558811739*^9, 3.9946769134390926`*^9, 3.9946775010813236`*^9, 
+  3.994678121192629*^9},
+ CellLabel->
+  "During evaluation of \
+In[3]:=",ExpressionUUID->"204cfd7c-eb2a-c847-af7f-a45349587232"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"** \"\>", "\[InvisibleSpace]", "DefTensor", 
+   "\[InvisibleSpace]", "\<\": Defining \"\>", 
+   "\[InvisibleSpace]", "\<\"coordinate scalar \"\>", "\[InvisibleSpace]", 
+   RowBox[{"t", "[", "]"}], "\[InvisibleSpace]", "\<\". \"\>", 
+   "\[InvisibleSpace]", "\<\"\"\>"}],
+  SequenceForm[
+  "** ", xAct`xTensor`DefTensor, ": Defining ", "coordinate scalar ", 
+   $CellContext`t[], ". ", ""],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.9946756977559795`*^9, 3.9946757745514164`*^9, 
+  3.994676558811739*^9, 3.9946769134390926`*^9, 3.9946775010813236`*^9, 
+  3.9946781211956234`*^9},
+ CellLabel->
+  "During evaluation of \
+In[3]:=",ExpressionUUID->"1345b36a-8e13-a54a-b40a-54566b249c53"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"** \"\>", "\[InvisibleSpace]", "DefTensor", 
+   "\[InvisibleSpace]", "\<\": Defining \"\>", 
+   "\[InvisibleSpace]", "\<\"coordinate scalar \"\>", "\[InvisibleSpace]", 
+   RowBox[{"r", "[", "]"}], "\[InvisibleSpace]", "\<\". \"\>", 
+   "\[InvisibleSpace]", "\<\"\"\>"}],
+  SequenceForm[
+  "** ", xAct`xTensor`DefTensor, ": Defining ", "coordinate scalar ", 
+   $CellContext`r[], ". ", ""],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.9946756977559795`*^9, 3.9946757745514164`*^9, 
+  3.994676558811739*^9, 3.9946769134390926`*^9, 3.9946775010813236`*^9, 
+  3.994678121198612*^9},
+ CellLabel->
+  "During evaluation of \
+In[3]:=",ExpressionUUID->"abbb352a-040f-ae40-a061-b041bc8469ea"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"** \"\>", "\[InvisibleSpace]", "DefTensor", 
+   "\[InvisibleSpace]", "\<\": Defining \"\>", 
+   "\[InvisibleSpace]", "\<\"coordinate scalar \"\>", "\[InvisibleSpace]", 
+   RowBox[{"\[Theta]", "[", "]"}], "\[InvisibleSpace]", "\<\". \"\>", 
+   "\[InvisibleSpace]", "\<\"\"\>"}],
+  SequenceForm[
+  "** ", xAct`xTensor`DefTensor, ": Defining ", "coordinate scalar ", 
+   $CellContext`\[Theta][], ". ", ""],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.9946756977559795`*^9, 3.9946757745514164`*^9, 
+  3.994676558811739*^9, 3.9946769134390926`*^9, 3.9946775010813236`*^9, 
+  3.9946781212005997`*^9},
+ CellLabel->
+  "During evaluation of \
+In[3]:=",ExpressionUUID->"31ea1600-f353-ea46-9792-25a8f5e1c7bd"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"** \"\>", "\[InvisibleSpace]", "DefTensor", 
+   "\[InvisibleSpace]", "\<\": Defining \"\>", 
+   "\[InvisibleSpace]", "\<\"coordinate scalar \"\>", "\[InvisibleSpace]", 
+   RowBox[{"\[Phi]", "[", "]"}], "\[InvisibleSpace]", "\<\". \"\>", 
+   "\[InvisibleSpace]", "\<\"\"\>"}],
+  SequenceForm[
+  "** ", xAct`xTensor`DefTensor, ": Defining ", "coordinate scalar ", 
+   $CellContext`\[Phi][], ". ", ""],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.9946756977559795`*^9, 3.9946757745514164`*^9, 
+  3.994676558811739*^9, 3.9946769134390926`*^9, 3.9946775010813236`*^9, 
+  3.994678121204588*^9},
+ CellLabel->
+  "During evaluation of \
+In[3]:=",ExpressionUUID->"81729a85-691c-c94e-a505-f88766aa9ad6"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"** \"\>", "\[InvisibleSpace]", "DefMapping", 
+   "\[InvisibleSpace]", "\<\": Defining \"\>", 
+   "\[InvisibleSpace]", "\<\"mapping \"\>", "\[InvisibleSpace]", "sc", 
+   "\[InvisibleSpace]", "\<\". \"\>", "\[InvisibleSpace]", "\<\"\"\>"}],
+  SequenceForm[
+  "** ", xAct`xTensor`DefMapping, ": Defining ", "mapping ", $CellContext`sc, 
+   ". ", ""],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.9946756977559795`*^9, 3.9946757745514164`*^9, 
+  3.994676558811739*^9, 3.9946769134390926`*^9, 3.9946775010813236`*^9, 
+  3.9946781212733784`*^9},
+ CellLabel->
+  "During evaluation of \
+In[3]:=",ExpressionUUID->"baffb4d0-5b09-2743-acc6-7c687918c478"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"** \"\>", "\[InvisibleSpace]", "DefMapping", 
+   "\[InvisibleSpace]", "\<\": Defining \"\>", 
+   "\[InvisibleSpace]", "\<\"inverse mapping \"\>", "\[InvisibleSpace]", 
+   "isc", "\[InvisibleSpace]", "\<\". \"\>", "\[InvisibleSpace]", "\<\"\"\>"}],
+  SequenceForm[
+  "** ", xAct`xTensor`DefMapping, ": Defining ", 
+   "inverse mapping ", $CellContext`isc, ". ", ""],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.9946756977559795`*^9, 3.9946757745514164`*^9, 
+  3.994676558811739*^9, 3.9946769134390926`*^9, 3.9946775010813236`*^9, 
+  3.9946781212763844`*^9},
+ CellLabel->
+  "During evaluation of \
+In[3]:=",ExpressionUUID->"5313e134-f0cd-0445-b348-faf20f58b22d"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"** \"\>", "\[InvisibleSpace]", "DefTensor", 
+   "\[InvisibleSpace]", "\<\": Defining \"\>", 
+   "\[InvisibleSpace]", "\<\"mapping differential tensor \"\>", "\[InvisibleSpace]", 
+   RowBox[{"disc", "[", 
+    RowBox[{
+     RowBox[{"-", "\[FormalA]"}], ",", "isca"}], "]"}], 
+   "\[InvisibleSpace]", "\<\". \"\>", "\[InvisibleSpace]", "\<\"\"\>"}],
+  SequenceForm[
+  "** ", xAct`xTensor`DefTensor, ": Defining ", 
+   "mapping differential tensor ", 
+   $CellContext`disc[-\[FormalA], $CellContext`isca], ". ", ""],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.9946756977559795`*^9, 3.9946757745514164`*^9, 
+  3.994676558811739*^9, 3.9946769134390926`*^9, 3.9946775010813236`*^9, 
+  3.994678121312275*^9},
+ CellLabel->
+  "During evaluation of \
+In[3]:=",ExpressionUUID->"45294df5-b3c3-3446-be21-f7cac82ab272"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"** \"\>", "\[InvisibleSpace]", "DefTensor", 
+   "\[InvisibleSpace]", "\<\": Defining \"\>", 
+   "\[InvisibleSpace]", "\<\"mapping differential tensor \"\>", "\[InvisibleSpace]", 
+   RowBox[{"dsc", "[", 
+    RowBox[{
+     RowBox[{"-", "a"}], ",", "sc\[FormalA]"}], "]"}], 
+   "\[InvisibleSpace]", "\<\". \"\>", "\[InvisibleSpace]", "\<\"\"\>"}],
+  SequenceForm[
+  "** ", xAct`xTensor`DefTensor, ": Defining ", 
+   "mapping differential tensor ", 
+   $CellContext`dsc[-$CellContext`a, $CellContext`sc\[FormalA]], ". ", ""],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.9946756977559795`*^9, 3.9946757745514164`*^9, 
+  3.994676558811739*^9, 3.9946769134390926`*^9, 3.9946775010813236`*^9, 
+  3.994678121315304*^9},
+ CellLabel->
+  "During evaluation of \
+In[3]:=",ExpressionUUID->"493a4cc5-1fba-2947-b804-3662b3557199"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"** \"\>", "\[InvisibleSpace]", "DefBasis", 
+   "\[InvisibleSpace]", "\<\": Defining \"\>", 
+   "\[InvisibleSpace]", "\<\"basis \"\>", "\[InvisibleSpace]", "sc", 
+   "\[InvisibleSpace]", "\<\". \"\>", 
+   "\[InvisibleSpace]", "\<\"Coordinated basis.\"\>"}],
+  SequenceForm[
+  "** ", xAct`xCoba`DefBasis, ": Defining ", "basis ", $CellContext`sc, ". ", 
+   "Coordinated basis."],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.9946756977559795`*^9, 3.9946757745514164`*^9, 
+  3.994676558811739*^9, 3.9946769134390926`*^9, 3.9946775010813236`*^9, 
+  3.9946781213182583`*^9},
+ CellLabel->
+  "During evaluation of \
+In[3]:=",ExpressionUUID->"572b0d90-efb5-174c-acd6-535200e0b0f1"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"** \"\>", "\[InvisibleSpace]", "DefCovD", 
+   "\[InvisibleSpace]", "\<\": Defining \"\>", 
+   "\[InvisibleSpace]", "\<\"parallel derivative \"\>", "\[InvisibleSpace]", 
+   RowBox[{"PDsc", "[", 
+    RowBox[{"-", "a"}], "]"}], "\[InvisibleSpace]", "\<\". \"\>", 
+   "\[InvisibleSpace]", "\<\"\"\>"}],
+  SequenceForm[
+  "** ", xAct`xTensor`DefCovD, ": Defining ", "parallel derivative ", 
+   $CellContext`PDsc[-$CellContext`a], ". ", ""],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.9946756977559795`*^9, 3.9946757745514164`*^9, 
+  3.994676558811739*^9, 3.9946769134390926`*^9, 3.9946775010813236`*^9, 
+  3.9946781213542004`*^9},
+ CellLabel->
+  "During evaluation of \
+In[3]:=",ExpressionUUID->"14303566-671e-324e-9101-de39ee5f1083"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"** \"\>", "\[InvisibleSpace]", "DefTensor", 
+   "\[InvisibleSpace]", "\<\": Defining \"\>", 
+   "\[InvisibleSpace]", "\<\"vanishing torsion tensor \"\>", "\[InvisibleSpace]", 
+   RowBox[{"TorsionPDsc", "[", 
+    RowBox[{"a", ",", 
+     RowBox[{"-", "b"}], ",", 
+     RowBox[{"-", "c"}]}], "]"}], "\[InvisibleSpace]", "\<\". \"\>", 
+   "\[InvisibleSpace]", "\<\"\"\>"}],
+  SequenceForm[
+  "** ", xAct`xTensor`DefTensor, ": Defining ", "vanishing torsion tensor ", 
+   $CellContext`TorsionPDsc[$CellContext`a, -$CellContext`b, -$CellContext`c],
+    ". ", ""],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.9946756977559795`*^9, 3.9946757745514164`*^9, 
+  3.994676558811739*^9, 3.9946769134390926`*^9, 3.9946775010813236`*^9, 
+  3.9946781213581944`*^9},
+ CellLabel->
+  "During evaluation of \
+In[3]:=",ExpressionUUID->"07a1b0f2-cffc-b441-bc4b-9cf2da33458b"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"** \"\>", "\[InvisibleSpace]", "DefTensor", 
+   "\[InvisibleSpace]", "\<\": Defining \"\>", 
+   "\[InvisibleSpace]", "\<\"symmetric Christoffel tensor \"\>", "\[InvisibleSpace]", 
+   RowBox[{"ChristoffelPDsc", "[", 
+    RowBox[{"a", ",", 
+     RowBox[{"-", "b"}], ",", 
+     RowBox[{"-", "c"}]}], "]"}], "\[InvisibleSpace]", "\<\". \"\>", 
+   "\[InvisibleSpace]", "\<\"\"\>"}],
+  SequenceForm[
+  "** ", xAct`xTensor`DefTensor, ": Defining ", 
+   "symmetric Christoffel tensor ", 
+   $CellContext`ChristoffelPDsc[$CellContext`a, -$CellContext`b, \
+-$CellContext`c], ". ", ""],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.9946756977559795`*^9, 3.9946757745514164`*^9, 
+  3.994676558811739*^9, 3.9946769134390926`*^9, 3.9946775010813236`*^9, 
+  3.9946781213611755`*^9},
+ CellLabel->
+  "During evaluation of \
+In[3]:=",ExpressionUUID->"54bc059d-917a-c34c-ae87-46cda03c6f10"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"** \"\>", "\[InvisibleSpace]", "DefTensor", 
+   "\[InvisibleSpace]", "\<\": Defining \"\>", 
+   "\[InvisibleSpace]", "\<\"vanishing Riemann tensor \"\>", "\[InvisibleSpace]", 
+   RowBox[{"RiemannPDsc", "[", 
+    RowBox[{
+     RowBox[{"-", "a"}], ",", 
+     RowBox[{"-", "b"}], ",", 
+     RowBox[{"-", "c"}], ",", "d"}], "]"}], "\[InvisibleSpace]", "\<\". \"\>",
+    "\[InvisibleSpace]", "\<\"\"\>"}],
+  SequenceForm[
+  "** ", xAct`xTensor`DefTensor, ": Defining ", "vanishing Riemann tensor ", 
+   $CellContext`RiemannPDsc[-$CellContext`a, -$CellContext`b, \
+-$CellContext`c, $CellContext`d], ". ", ""],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.9946756977559795`*^9, 3.9946757745514164`*^9, 
+  3.994676558811739*^9, 3.9946769134390926`*^9, 3.9946775010813236`*^9, 
+  3.9946781213651657`*^9},
+ CellLabel->
+  "During evaluation of \
+In[3]:=",ExpressionUUID->"a8ff9e04-e944-c148-a2e6-162b5ad42952"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"** \"\>", "\[InvisibleSpace]", "DefTensor", 
+   "\[InvisibleSpace]", "\<\": Defining \"\>", 
+   "\[InvisibleSpace]", "\<\"vanishing Ricci tensor \"\>", "\[InvisibleSpace]", 
+   RowBox[{"RicciPDsc", "[", 
+    RowBox[{
+     RowBox[{"-", "a"}], ",", 
+     RowBox[{"-", "b"}]}], "]"}], "\[InvisibleSpace]", "\<\". \"\>", 
+   "\[InvisibleSpace]", "\<\"\"\>"}],
+  SequenceForm[
+  "** ", xAct`xTensor`DefTensor, ": Defining ", "vanishing Ricci tensor ", 
+   $CellContext`RicciPDsc[-$CellContext`a, -$CellContext`b], ". ", ""],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.9946756977559795`*^9, 3.9946757745514164`*^9, 
+  3.994676558811739*^9, 3.9946769134390926`*^9, 3.9946775010813236`*^9, 
+  3.994678121368124*^9},
+ CellLabel->
+  "During evaluation of \
+In[3]:=",ExpressionUUID->"895867e0-695b-e848-9369-a10ec3f5c703"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"** \"\>", "\[InvisibleSpace]", "DefTensor", 
+   "\[InvisibleSpace]", "\<\": Defining \"\>", 
+   "\[InvisibleSpace]", "\<\"antisymmetric +1 density \"\>", "\[InvisibleSpace]", 
+   RowBox[{"etaUpsc", "[", 
+    RowBox[{"a", ",", "b", ",", "c", ",", "d"}], "]"}], 
+   "\[InvisibleSpace]", "\<\". \"\>", "\[InvisibleSpace]", "\<\"\"\>"}],
+  SequenceForm[
+  "** ", xAct`xTensor`DefTensor, ": Defining ", "antisymmetric +1 density ", 
+   $CellContext`etaUpsc[$CellContext`a, $CellContext`b, $CellContext`c, \
+$CellContext`d], ". ", ""],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.9946756977559795`*^9, 3.9946757745514164`*^9, 
+  3.994676558811739*^9, 3.9946769134390926`*^9, 3.9946775010813236`*^9, 
+  3.9946781213711166`*^9},
+ CellLabel->
+  "During evaluation of \
+In[3]:=",ExpressionUUID->"626a4b5b-496f-7b42-9a24-8476ed5b05aa"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"** \"\>", "\[InvisibleSpace]", "DefTensor", 
+   "\[InvisibleSpace]", "\<\": Defining \"\>", 
+   "\[InvisibleSpace]", "\<\"antisymmetric -1 density \"\>", "\[InvisibleSpace]", 
+   RowBox[{"etaDownsc", "[", 
+    RowBox[{
+     RowBox[{"-", "a"}], ",", 
+     RowBox[{"-", "b"}], ",", 
+     RowBox[{"-", "c"}], ",", 
+     RowBox[{"-", "d"}]}], "]"}], "\[InvisibleSpace]", "\<\". \"\>", 
+   "\[InvisibleSpace]", "\<\"\"\>"}],
+  SequenceForm[
+  "** ", xAct`xTensor`DefTensor, ": Defining ", "antisymmetric -1 density ", 
+   $CellContext`etaDownsc[-$CellContext`a, -$CellContext`b, -$CellContext`c, \
+-$CellContext`d], ". ", ""],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.9946756977559795`*^9, 3.9946757745514164`*^9, 
+  3.994676558811739*^9, 3.9946769134390926`*^9, 3.9946775010813236`*^9, 
+  3.99467812137311*^9},
+ CellLabel->
+  "During evaluation of \
+In[3]:=",ExpressionUUID->"95032433-1612-f249-aab7-7261d9b0de90"]
+}, Open  ]]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["Set l and P", "Subtitle",
+ CellChangeTimes->{{3.9946758606710625`*^9, 
+  3.9946758642987766`*^9}},ExpressionUUID->"414c5cb3-c435-124c-9990-\
+feee2523ef7d"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[{
+ RowBox[{
+  RowBox[{"DefConstantSymbol", "[", "\[Epsilon]", "]"}], ";"}], "\n", 
+ RowBox[{
+  RowBox[{"DefScalarFunction", "[", "\[Nu]", "]"}], ";"}], "\n", 
+ RowBox[{
+  RowBox[{"DefScalarFunction", "[", "\[Lambda]", "]"}], ";"}], "\n", 
+ RowBox[{
+  RowBox[{"DefScalarFunction", "[", "H0", "]"}], ";"}], "\n", 
+ RowBox[{
+  RowBox[{"DefScalarFunction", "[", "H2", "]"}], ";"}], "\n", 
+ RowBox[{
+  RowBox[{"DefScalarFunction", "[", "k", "]"}], ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"DefScalarFunction", "[", "P", "]"}], ";"}]}], "Input",
+ CellChangeTimes->{{3.9946758070814056`*^9, 3.994675828556019*^9}, {
+  3.994676429462406*^9, 3.994676438516567*^9}, {3.9946767763634872`*^9, 
+  3.99467680414386*^9}, {3.9946774006614056`*^9, 3.994677422090063*^9}},
+ CellLabel->"In[9]:=",ExpressionUUID->"e33b8da4-d46a-a64f-9e47-4dacabe48ff2"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"** \"\>", "\[InvisibleSpace]", "DefConstantSymbol", 
+   "\[InvisibleSpace]", "\<\": Defining \"\>", 
+   "\[InvisibleSpace]", "\<\"constant symbol \"\>", "\[InvisibleSpace]", 
+   "\[Epsilon]", "\[InvisibleSpace]", "\<\". \"\>", 
+   "\[InvisibleSpace]", "\<\"\"\>"}],
+  SequenceForm[
+  "** ", xAct`xTensor`DefConstantSymbol, ": Defining ", 
+   "constant symbol ", $CellContext`\[Epsilon], ". ", ""],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.994676565591135*^9, 3.994676918723543*^9, 
+  3.9946775059957886`*^9, 3.994678125398876*^9},
+ CellLabel->
+  "During evaluation of \
+In[9]:=",ExpressionUUID->"0639bae5-c35e-c94b-ba8e-83d350d0c942"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"** \"\>", "\[InvisibleSpace]", "DefScalarFunction", 
+   "\[InvisibleSpace]", "\<\": Defining \"\>", 
+   "\[InvisibleSpace]", "\<\"scalar function \"\>", "\[InvisibleSpace]", 
+   "\[Nu]", "\[InvisibleSpace]", "\<\". \"\>", 
+   "\[InvisibleSpace]", "\<\"\"\>"}],
+  SequenceForm[
+  "** ", xAct`xTensor`DefScalarFunction, ": Defining ", 
+   "scalar function ", $CellContext`\[Nu], ". ", ""],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.994676565591135*^9, 3.994676918723543*^9, 
+  3.9946775059957886`*^9, 3.994678125401869*^9},
+ CellLabel->
+  "During evaluation of \
+In[9]:=",ExpressionUUID->"67663ca1-e992-4a43-b3e3-7ce156dd8512"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"** \"\>", "\[InvisibleSpace]", "DefScalarFunction", 
+   "\[InvisibleSpace]", "\<\": Defining \"\>", 
+   "\[InvisibleSpace]", "\<\"scalar function \"\>", "\[InvisibleSpace]", 
+   "\[Lambda]", "\[InvisibleSpace]", "\<\". \"\>", 
+   "\[InvisibleSpace]", "\<\"\"\>"}],
+  SequenceForm[
+  "** ", xAct`xTensor`DefScalarFunction, ": Defining ", 
+   "scalar function ", $CellContext`\[Lambda], ". ", ""],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.994676565591135*^9, 3.994676918723543*^9, 
+  3.9946775059957886`*^9, 3.9946781254083366`*^9},
+ CellLabel->
+  "During evaluation of \
+In[9]:=",ExpressionUUID->"c4b88d18-cef3-4741-a75a-0f1c9244f0e3"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"** \"\>", "\[InvisibleSpace]", "DefScalarFunction", 
+   "\[InvisibleSpace]", "\<\": Defining \"\>", 
+   "\[InvisibleSpace]", "\<\"scalar function \"\>", "\[InvisibleSpace]", "H0",
+    "\[InvisibleSpace]", "\<\". \"\>", "\[InvisibleSpace]", "\<\"\"\>"}],
+  SequenceForm[
+  "** ", xAct`xTensor`DefScalarFunction, ": Defining ", 
+   "scalar function ", $CellContext`H0, ". ", ""],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.994676565591135*^9, 3.994676918723543*^9, 
+  3.9946775059957886`*^9, 3.9946781254102974`*^9},
+ CellLabel->
+  "During evaluation of \
+In[9]:=",ExpressionUUID->"9171d7fd-13e7-0a48-bda7-d224f14fa398"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"** \"\>", "\[InvisibleSpace]", "DefScalarFunction", 
+   "\[InvisibleSpace]", "\<\": Defining \"\>", 
+   "\[InvisibleSpace]", "\<\"scalar function \"\>", "\[InvisibleSpace]", "H2",
+    "\[InvisibleSpace]", "\<\". \"\>", "\[InvisibleSpace]", "\<\"\"\>"}],
+  SequenceForm[
+  "** ", xAct`xTensor`DefScalarFunction, ": Defining ", 
+   "scalar function ", $CellContext`H2, ". ", ""],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.994676565591135*^9, 3.994676918723543*^9, 
+  3.9946775059957886`*^9, 3.994678125414713*^9},
+ CellLabel->
+  "During evaluation of \
+In[9]:=",ExpressionUUID->"9555192c-322b-8c41-b157-ba3931f5c371"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"** \"\>", "\[InvisibleSpace]", "DefScalarFunction", 
+   "\[InvisibleSpace]", "\<\": Defining \"\>", 
+   "\[InvisibleSpace]", "\<\"scalar function \"\>", "\[InvisibleSpace]", "k", 
+   "\[InvisibleSpace]", "\<\". \"\>", "\[InvisibleSpace]", "\<\"\"\>"}],
+  SequenceForm[
+  "** ", xAct`xTensor`DefScalarFunction, ": Defining ", 
+   "scalar function ", $CellContext`k, ". ", ""],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.994676565591135*^9, 3.994676918723543*^9, 
+  3.9946775059957886`*^9, 3.9946781254167175`*^9},
+ CellLabel->
+  "During evaluation of \
+In[9]:=",ExpressionUUID->"e32ac53c-8fee-db40-8f39-f469815ee3ef"],
+
+Cell[BoxData[
+ InterpretationBox[
+  RowBox[{"\<\"** \"\>", "\[InvisibleSpace]", "DefScalarFunction", 
+   "\[InvisibleSpace]", "\<\": Defining \"\>", 
+   "\[InvisibleSpace]", "\<\"scalar function \"\>", "\[InvisibleSpace]", "P", 
+   "\[InvisibleSpace]", "\<\". \"\>", "\[InvisibleSpace]", "\<\"\"\>"}],
+  SequenceForm[
+  "** ", xAct`xTensor`DefScalarFunction, ": Defining ", 
+   "scalar function ", $CellContext`P, ". ", ""],
+  Editable->False]], "Print",
+ CellChangeTimes->{3.994676565591135*^9, 3.994676918723543*^9, 
+  3.9946775059957886`*^9, 3.994678125418701*^9},
+ CellLabel->
+  "During evaluation of \
+In[9]:=",ExpressionUUID->"615fbfb1-9bb1-734e-8456-04eed407872d"]
+}, Open  ]]
+}, Open  ]]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["Set background metric", "Subtitle",
+ CellChangeTimes->{{3.9946758838393555`*^9, 
+  3.9946758908819046`*^9}},ExpressionUUID->"7a21a151-539a-4743-bc0d-\
+c5ea6b6f35fd"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[{
+ RowBox[{
+  RowBox[{"Matrixgb", "=", 
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{"{", 
+      RowBox[{
+       RowBox[{"-", 
+        RowBox[{"Exp", "[", 
+         RowBox[{"2", " ", 
+          RowBox[{"\[Nu]", "[", 
+           RowBox[{"r", "[", "]"}], "]"}]}], "]"}]}], ",", "0", ",", "0", ",",
+        "0"}], "}"}], ",", 
+     RowBox[{"{", 
+      RowBox[{"0", ",", 
+       RowBox[{"Exp", "[", 
+        RowBox[{"2", " ", 
+         RowBox[{"\[Lambda]", "[", 
+          RowBox[{"r", "[", "]"}], "]"}]}], "]"}], ",", "0", ",", "0"}], 
+      "}"}], ",", 
+     RowBox[{"{", 
+      RowBox[{"0", ",", "0", ",", 
+       RowBox[{
+        RowBox[{"r", "[", "]"}], "^", "2"}], ",", "0"}], "}"}], ",", 
+     RowBox[{"{", 
+      RowBox[{"0", ",", "0", ",", "0", ",", 
+       RowBox[{
+        RowBox[{
+         RowBox[{"r", "[", "]"}], "^", "2"}], " ", 
+        RowBox[{
+         RowBox[{"Sin", "[", 
+          RowBox[{"\[Theta]", "[", "]"}], "]"}], "^", "2"}]}]}], "}"}]}], 
+    "}"}]}], ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"gb", " ", "=", " ", 
+   RowBox[{"CTensor", "[", 
+    RowBox[{"Matrixgb", ",", 
+     RowBox[{"{", 
+      RowBox[{
+       RowBox[{"-", "sc"}], ",", 
+       RowBox[{"-", "sc"}]}], "}"}]}], "]"}]}], ";"}], "\[IndentingNewLine]", 
+ RowBox[{"gb", "[", 
+  RowBox[{
+   RowBox[{"-", "a"}], ",", 
+   RowBox[{"-", "b"}]}], "]"}]}], "Input",
+ CellChangeTimes->{{3.994675901986763*^9, 3.994675901986763*^9}, {
+  3.994676046099066*^9, 3.994676092014761*^9}, {3.9946761370364857`*^9, 
+  3.9946761837566986`*^9}, {3.9946762169591694`*^9, 3.994676217851282*^9}},
+ CellLabel->"In[16]:=",ExpressionUUID->"c45b62d7-104b-6842-a0ba-610b9ac4de58"],
+
+Cell[BoxData[
+ InterpretationBox[
+  StyleBox[GridBox[{
+     {
+      StyleBox[GridBox[{
+         {
+          TagBox[
+           TooltipBox[
+            RowBox[{"-", 
+             SuperscriptBox["\[ExponentialE]", 
+              RowBox[{"2", " ", 
+               RowBox[{
+                InterpretationBox[
+                 StyleBox["\[Nu]",
+                  ShowAutoStyles->False,
+                  AutoSpacing->False],
+                 $CellContext`\[Nu],
+                 Editable->False], "[", 
+                InterpretationBox[
+                 StyleBox["r",
+                  ShowAutoStyles->False,
+                  AutoSpacing->False],
+                 $CellContext`r[],
+                 Editable->False], "]"}]}]]}],
+            RowBox[{
+              RowBox[{"{", 
+                RowBox[{"1", ",", "1"}], "}"}], "\[Rule]", 
+              RowBox[{"-", 
+                SuperscriptBox["\[ExponentialE]", 
+                 RowBox[{"2", " ", 
+                   RowBox[{
+                    InterpretationBox[
+                    StyleBox[
+                    RowBox[{"\[Nu]"}], AutoSpacing -> False, ShowAutoStyles -> 
+                    False], $CellContext`\[Nu], Editable -> False], "[", 
+                    InterpretationBox[
+                    StyleBox[
+                    "r", AutoSpacing -> False, ShowAutoStyles -> False], 
+                    $CellContext`r[], Editable -> False], "]"}]}]]}]}]],
+           Annotation[#, {1, 1} -> -E^(2 $CellContext`\[Nu][
+                 $CellContext`r[]]), "Tooltip"]& ], 
+          TagBox[
+           TooltipBox["0",
+            RowBox[{
+              RowBox[{"{", 
+                RowBox[{"1", ",", "2"}], "}"}], "\[Rule]", "0"}]],
+           Annotation[#, {1, 2} -> 0, "Tooltip"]& ], 
+          TagBox[
+           TooltipBox["0",
+            RowBox[{
+              RowBox[{"{", 
+                RowBox[{"1", ",", "3"}], "}"}], "\[Rule]", "0"}]],
+           Annotation[#, {1, 3} -> 0, "Tooltip"]& ], 
+          TagBox[
+           TooltipBox["0",
+            RowBox[{
+              RowBox[{"{", 
+                RowBox[{"1", ",", "4"}], "}"}], "\[Rule]", "0"}]],
+           Annotation[#, {1, 4} -> 0, "Tooltip"]& ]},
+         {
+          TagBox[
+           TooltipBox["0",
+            RowBox[{
+              RowBox[{"{", 
+                RowBox[{"2", ",", "1"}], "}"}], "\[Rule]", "0"}]],
+           Annotation[#, {2, 1} -> 0, "Tooltip"]& ], 
+          TagBox[
+           TooltipBox[
+            SuperscriptBox["\[ExponentialE]", 
+             RowBox[{"2", " ", 
+              RowBox[{
+               InterpretationBox[
+                StyleBox["\[Lambda]",
+                 ShowAutoStyles->False,
+                 AutoSpacing->False],
+                $CellContext`\[Lambda],
+                Editable->False], "[", 
+               InterpretationBox[
+                StyleBox["r",
+                 ShowAutoStyles->False,
+                 AutoSpacing->False],
+                $CellContext`r[],
+                Editable->False], "]"}]}]],
+            RowBox[{
+              RowBox[{"{", 
+                RowBox[{"2", ",", "2"}], "}"}], "\[Rule]", 
+              SuperscriptBox["\[ExponentialE]", 
+               RowBox[{"2", " ", 
+                 RowBox[{
+                   InterpretationBox[
+                    StyleBox[
+                    RowBox[{"\[Lambda]"}], AutoSpacing -> False, 
+                    ShowAutoStyles -> False], $CellContext`\[Lambda], 
+                    Editable -> False], "[", 
+                   InterpretationBox[
+                    StyleBox[
+                    "r", AutoSpacing -> False, ShowAutoStyles -> False], 
+                    $CellContext`r[], Editable -> False], "]"}]}]]}]],
+           Annotation[#, {2, 2} -> E^(2 $CellContext`\[Lambda][
+                $CellContext`r[]]), "Tooltip"]& ], 
+          TagBox[
+           TooltipBox["0",
+            RowBox[{
+              RowBox[{"{", 
+                RowBox[{"2", ",", "3"}], "}"}], "\[Rule]", "0"}]],
+           Annotation[#, {2, 3} -> 0, "Tooltip"]& ], 
+          TagBox[
+           TooltipBox["0",
+            RowBox[{
+              RowBox[{"{", 
+                RowBox[{"2", ",", "4"}], "}"}], "\[Rule]", "0"}]],
+           Annotation[#, {2, 4} -> 0, "Tooltip"]& ]},
+         {
+          TagBox[
+           TooltipBox["0",
+            RowBox[{
+              RowBox[{"{", 
+                RowBox[{"3", ",", "1"}], "}"}], "\[Rule]", "0"}]],
+           Annotation[#, {3, 1} -> 0, "Tooltip"]& ], 
+          TagBox[
+           TooltipBox["0",
+            RowBox[{
+              RowBox[{"{", 
+                RowBox[{"3", ",", "2"}], "}"}], "\[Rule]", "0"}]],
+           Annotation[#, {3, 2} -> 0, "Tooltip"]& ], 
+          TagBox[
+           TooltipBox[
+            SuperscriptBox[
+             InterpretationBox[
+              StyleBox["r",
+               ShowAutoStyles->False,
+               AutoSpacing->False],
+              $CellContext`r[],
+              Editable->False], "2"],
+            RowBox[{
+              RowBox[{"{", 
+                RowBox[{"3", ",", "3"}], "}"}], "\[Rule]", 
+              SuperscriptBox[
+               InterpretationBox[
+                StyleBox["r", AutoSpacing -> False, ShowAutoStyles -> False], 
+                $CellContext`r[], Editable -> False], "2"]}]],
+           Annotation[#, {3, 3} -> $CellContext`r[]^2, "Tooltip"]& ], 
+          TagBox[
+           TooltipBox["0",
+            RowBox[{
+              RowBox[{"{", 
+                RowBox[{"3", ",", "4"}], "}"}], "\[Rule]", "0"}]],
+           Annotation[#, {3, 4} -> 0, "Tooltip"]& ]},
+         {
+          TagBox[
+           TooltipBox["0",
+            RowBox[{
+              RowBox[{"{", 
+                RowBox[{"4", ",", "1"}], "}"}], "\[Rule]", "0"}]],
+           Annotation[#, {4, 1} -> 0, "Tooltip"]& ], 
+          TagBox[
+           TooltipBox["0",
+            RowBox[{
+              RowBox[{"{", 
+                RowBox[{"4", ",", "2"}], "}"}], "\[Rule]", "0"}]],
+           Annotation[#, {4, 2} -> 0, "Tooltip"]& ], 
+          TagBox[
+           TooltipBox["0",
+            RowBox[{
+              RowBox[{"{", 
+                RowBox[{"4", ",", "3"}], "}"}], "\[Rule]", "0"}]],
+           Annotation[#, {4, 3} -> 0, "Tooltip"]& ], 
+          TagBox[
+           TooltipBox[
+            RowBox[{
+             SuperscriptBox[
+              InterpretationBox[
+               StyleBox["r",
+                ShowAutoStyles->False,
+                AutoSpacing->False],
+               $CellContext`r[],
+               Editable->False], "2"], " ", 
+             SuperscriptBox[
+              RowBox[{
+               InterpretationBox[
+                StyleBox["Sin",
+                 ShowAutoStyles->False,
+                 AutoSpacing->False],
+                Sin,
+                Editable->False], "[", 
+               InterpretationBox[
+                StyleBox["\[Theta]",
+                 ShowAutoStyles->False,
+                 AutoSpacing->False],
+                $CellContext`\[Theta][],
+                Editable->False], "]"}], "2"]}],
+            RowBox[{
+              RowBox[{"{", 
+                RowBox[{"4", ",", "4"}], "}"}], "\[Rule]", 
+              RowBox[{
+                SuperscriptBox[
+                 InterpretationBox[
+                  StyleBox[
+                  "r", AutoSpacing -> False, ShowAutoStyles -> False], 
+                  $CellContext`r[], Editable -> False], "2"], " ", 
+                SuperscriptBox[
+                 RowBox[{
+                   InterpretationBox[
+                    StyleBox[
+                    RowBox[{"Sin"}], AutoSpacing -> False, ShowAutoStyles -> 
+                    False], Sin, Editable -> False], "[", 
+                   InterpretationBox[
+                    StyleBox[
+                    "\[Theta]", AutoSpacing -> False, ShowAutoStyles -> 
+                    False], 
+                    $CellContext`\[Theta][], Editable -> False], "]"}], 
+                 "2"]}]}]],
+           Annotation[#, {4, 4} -> $CellContext`r[]^2 Sin[
+                $CellContext`\[Theta][]]^2, "Tooltip"]& ]}
+        },
+        AutoDelete->False,
+        GridBoxDividers->{
+         "ColumnsIndexed" -> {1 -> RGBColor[1, 0, 0], 5 -> RGBColor[1, 0, 0]},
+           "RowsIndexed" -> {1 -> RGBColor[1, 0, 0], 5 -> RGBColor[1, 0, 0]}}],
+       FontSize->Small], 
+      StyleBox[GridBox[{
+         {" ", " "},
+         {"a", "b"}
+        },
+        GridBoxSpacings->{"Columns" -> {
+            Offset[0.], {
+             Offset[0.034999999999999996`]}, 
+            Offset[0.]}, "Rows" -> {{
+             Offset[0.]}}}],
+       FontSize->Rational[39, 4]]}
+    },
+    GridBoxAlignment->{"Columns" -> {{Center}}, "Rows" -> {{Center}}},
+    GridBoxSpacings->{"Columns" -> {
+        Offset[0.27999999999999997`], {
+         Offset[0.034999999999999996`]}, 
+        Offset[0.27999999999999997`]}, "Rows" -> {
+        Offset[0.2], {
+         Offset[0.4]}, 
+        Offset[0.2]}}],
+   ShowAutoStyles->False,
+   AutoSpacing->False],
+  xAct`xCoba`CTensor[{{-E^(2 $CellContext`\[Nu][
+         $CellContext`r[]]), 0, 0, 0}, {0, E^(2 $CellContext`\[Lambda][
+        $CellContext`r[]]), 0, 0}, {0, 0, $CellContext`r[]^2, 0}, {
+    0, 0, 0, $CellContext`r[]^2 Sin[
+        $CellContext`\[Theta][]]^2}}, {-$CellContext`sc, -$CellContext`sc}, 
+   0][-$CellContext`a, -$CellContext`b],
+  Editable->False]], "Output",
+ CellChangeTimes->{3.994676573553505*^9, 3.9946769257512646`*^9, 
+  3.9946775103603*^9, 3.994678130657032*^9},
+ CellLabel->"Out[18]=",ExpressionUUID->"5a64c67d-c69f-7c47-91e3-2d7868eb3cb2"]
+}, Open  ]]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["Set perturbation", "Subtitle",
+ CellChangeTimes->{{3.9946759272164536`*^9, 
+  3.9946759312512608`*^9}},ExpressionUUID->"a201237f-0538-8c41-9064-\
+c8838ad7628a"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[{
+ RowBox[{
+  RowBox[{"Matrixh", " ", "=", " ", 
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{"{", 
+      RowBox[{
+       RowBox[{
+        RowBox[{"H0", "[", 
+         RowBox[{"r", "[", "]"}], "]"}], " ", 
+        RowBox[{"P", "[", 
+         RowBox[{"\[Theta]", "[", "]"}], "]"}], " ", 
+        RowBox[{"Exp", "[", 
+         RowBox[{"2", " ", 
+          RowBox[{"\[Nu]", "[", 
+           RowBox[{"r", "[", "]"}], "]"}]}], "]"}]}], ",", "0", ",", "0", ",",
+        "0"}], "}"}], ",", 
+     RowBox[{"{", 
+      RowBox[{"0", ",", 
+       RowBox[{
+        RowBox[{"H2", "[", 
+         RowBox[{"r", "[", "]"}], "]"}], " ", 
+        RowBox[{"P", "[", 
+         RowBox[{"\[Theta]", "[", "]"}], "]"}], " ", 
+        RowBox[{"Exp", "[", 
+         RowBox[{"2", " ", 
+          RowBox[{"\[Lambda]", "[", 
+           RowBox[{"r", "[", "]"}], "]"}]}], "]"}]}], ",", "0", ",", "0"}], 
+      "}"}], ",", 
+     RowBox[{"{", 
+      RowBox[{"0", ",", "0", ",", 
+       RowBox[{
+        RowBox[{
+         RowBox[{"r", "[", "]"}], "^", "2"}], " ", 
+        RowBox[{"k", "[", 
+         RowBox[{"r", "[", "]"}], "]"}], " ", 
+        RowBox[{"P", "[", 
+         RowBox[{"\[Theta]", "[", "]"}], "]"}]}], ",", "0"}], "}"}], ",", 
+     RowBox[{"{", 
+      RowBox[{"0", ",", "0", ",", "0", ",", 
+       RowBox[{
+        RowBox[{
+         RowBox[{"r", "[", "]"}], "^", "2"}], " ", 
+        RowBox[{
+         RowBox[{"Sin", "[", 
+          RowBox[{"\[Theta]", "[", "]"}], "]"}], "^", "2"}], " ", 
+        RowBox[{"k", "[", 
+         RowBox[{"r", "[", "]"}], "]"}], " ", 
+        RowBox[{"P", "[", 
+         RowBox[{"\[Theta]", "[", "]"}], "]"}]}]}], "}"}]}], "}"}]}], ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"h", " ", "=", " ", 
+   RowBox[{"CTensor", "[", 
+    RowBox[{"Matrixh", ",", 
+     RowBox[{"{", 
+      RowBox[{
+       RowBox[{"-", "sc"}], ",", 
+       RowBox[{"-", "sc"}]}], "}"}]}], "]"}]}], ";"}], "\[IndentingNewLine]", 
+ RowBox[{"h", "[", 
+  RowBox[{
+   RowBox[{"-", "a"}], ",", 
+   RowBox[{"-", "b"}]}], "]"}]}], "Input",
+ CellChangeTimes->{{3.9946759337637005`*^9, 3.9946759448588905`*^9}, {
+  3.9946760971739826`*^9, 3.9946761503562183`*^9}, {3.994676817811697*^9, 
+  3.9946768236907215`*^9}, {3.9946774495626106`*^9, 3.9946774697135906`*^9}},
+ CellLabel->"In[19]:=",ExpressionUUID->"91ef60cd-588f-b644-8b0c-e14d47d42ca3"],
+
+Cell[BoxData[
+ InterpretationBox[
+  StyleBox[GridBox[{
+     {
+      StyleBox[GridBox[{
+         {
+          TagBox[
+           TooltipBox[
+            RowBox[{
+             SuperscriptBox["\[ExponentialE]", 
+              RowBox[{"2", " ", 
+               RowBox[{
+                InterpretationBox[
+                 StyleBox["\[Nu]",
+                  ShowAutoStyles->False,
+                  AutoSpacing->False],
+                 $CellContext`\[Nu],
+                 Editable->False], "[", 
+                InterpretationBox[
+                 StyleBox["r",
+                  ShowAutoStyles->False,
+                  AutoSpacing->False],
+                 $CellContext`r[],
+                 Editable->False], "]"}]}]], " ", 
+             RowBox[{
+              InterpretationBox[
+               StyleBox["H0",
+                ShowAutoStyles->False,
+                AutoSpacing->False],
+               $CellContext`H0,
+               Editable->False], "[", 
+              InterpretationBox[
+               StyleBox["r",
+                ShowAutoStyles->False,
+                AutoSpacing->False],
+               $CellContext`r[],
+               Editable->False], "]"}], " ", 
+             RowBox[{
+              InterpretationBox[
+               StyleBox["P",
+                ShowAutoStyles->False,
+                AutoSpacing->False],
+               $CellContext`P,
+               Editable->False], "[", 
+              InterpretationBox[
+               StyleBox["\[Theta]",
+                ShowAutoStyles->False,
+                AutoSpacing->False],
+               $CellContext`\[Theta][],
+               Editable->False], "]"}]}],
+            RowBox[{
+              RowBox[{"{", 
+                RowBox[{"1", ",", "1"}], "}"}], "\[Rule]", 
+              RowBox[{
+                SuperscriptBox["\[ExponentialE]", 
+                 RowBox[{"2", " ", 
+                   RowBox[{
+                    InterpretationBox[
+                    StyleBox[
+                    RowBox[{"\[Nu]"}], AutoSpacing -> False, ShowAutoStyles -> 
+                    False], $CellContext`\[Nu], Editable -> False], "[", 
+                    InterpretationBox[
+                    StyleBox[
+                    "r", AutoSpacing -> False, ShowAutoStyles -> False], 
+                    $CellContext`r[], Editable -> False], "]"}]}]], " ", 
+                RowBox[{
+                  InterpretationBox[
+                   StyleBox[
+                    RowBox[{"H0"}], AutoSpacing -> False, ShowAutoStyles -> 
+                    False], $CellContext`H0, Editable -> False], "[", 
+                  InterpretationBox[
+                   StyleBox[
+                   "r", AutoSpacing -> False, ShowAutoStyles -> False], 
+                   $CellContext`r[], Editable -> False], "]"}], " ", 
+                RowBox[{
+                  InterpretationBox[
+                   StyleBox[
+                    RowBox[{"P"}], AutoSpacing -> False, ShowAutoStyles -> 
+                    False], $CellContext`P, Editable -> False], "[", 
+                  InterpretationBox[
+                   StyleBox[
+                   "\[Theta]", AutoSpacing -> False, ShowAutoStyles -> False], 
+                   $CellContext`\[Theta][], Editable -> False], "]"}]}]}]],
+           Annotation[#, {1, 1} -> E^(2 $CellContext`\[Nu][
+                 $CellContext`r[]]) $CellContext`H0[
+               $CellContext`r[]] $CellContext`P[
+               $CellContext`\[Theta][]], "Tooltip"]& ], 
+          TagBox[
+           TooltipBox["0",
+            RowBox[{
+              RowBox[{"{", 
+                RowBox[{"1", ",", "2"}], "}"}], "\[Rule]", "0"}]],
+           Annotation[#, {1, 2} -> 0, "Tooltip"]& ], 
+          TagBox[
+           TooltipBox["0",
+            RowBox[{
+              RowBox[{"{", 
+                RowBox[{"1", ",", "3"}], "}"}], "\[Rule]", "0"}]],
+           Annotation[#, {1, 3} -> 0, "Tooltip"]& ], 
+          TagBox[
+           TooltipBox["0",
+            RowBox[{
+              RowBox[{"{", 
+                RowBox[{"1", ",", "4"}], "}"}], "\[Rule]", "0"}]],
+           Annotation[#, {1, 4} -> 0, "Tooltip"]& ]},
+         {
+          TagBox[
+           TooltipBox["0",
+            RowBox[{
+              RowBox[{"{", 
+                RowBox[{"2", ",", "1"}], "}"}], "\[Rule]", "0"}]],
+           Annotation[#, {2, 1} -> 0, "Tooltip"]& ], 
+          TagBox[
+           TooltipBox[
+            RowBox[{
+             SuperscriptBox["\[ExponentialE]", 
+              RowBox[{"2", " ", 
+               RowBox[{
+                InterpretationBox[
+                 StyleBox["\[Lambda]",
+                  ShowAutoStyles->False,
+                  AutoSpacing->False],
+                 $CellContext`\[Lambda],
+                 Editable->False], "[", 
+                InterpretationBox[
+                 StyleBox["r",
+                  ShowAutoStyles->False,
+                  AutoSpacing->False],
+                 $CellContext`r[],
+                 Editable->False], "]"}]}]], " ", 
+             RowBox[{
+              InterpretationBox[
+               StyleBox["H2",
+                ShowAutoStyles->False,
+                AutoSpacing->False],
+               $CellContext`H2,
+               Editable->False], "[", 
+              InterpretationBox[
+               StyleBox["r",
+                ShowAutoStyles->False,
+                AutoSpacing->False],
+               $CellContext`r[],
+               Editable->False], "]"}], " ", 
+             RowBox[{
+              InterpretationBox[
+               StyleBox["P",
+                ShowAutoStyles->False,
+                AutoSpacing->False],
+               $CellContext`P,
+               Editable->False], "[", 
+              InterpretationBox[
+               StyleBox["\[Theta]",
+                ShowAutoStyles->False,
+                AutoSpacing->False],
+               $CellContext`\[Theta][],
+               Editable->False], "]"}]}],
+            RowBox[{
+              RowBox[{"{", 
+                RowBox[{"2", ",", "2"}], "}"}], "\[Rule]", 
+              RowBox[{
+                SuperscriptBox["\[ExponentialE]", 
+                 RowBox[{"2", " ", 
+                   RowBox[{
+                    InterpretationBox[
+                    StyleBox[
+                    RowBox[{"\[Lambda]"}], AutoSpacing -> False, 
+                    ShowAutoStyles -> False], $CellContext`\[Lambda], 
+                    Editable -> False], "[", 
+                    InterpretationBox[
+                    StyleBox[
+                    "r", AutoSpacing -> False, ShowAutoStyles -> False], 
+                    $CellContext`r[], Editable -> False], "]"}]}]], " ", 
+                RowBox[{
+                  InterpretationBox[
+                   StyleBox[
+                    RowBox[{"H2"}], AutoSpacing -> False, ShowAutoStyles -> 
+                    False], $CellContext`H2, Editable -> False], "[", 
+                  InterpretationBox[
+                   StyleBox[
+                   "r", AutoSpacing -> False, ShowAutoStyles -> False], 
+                   $CellContext`r[], Editable -> False], "]"}], " ", 
+                RowBox[{
+                  InterpretationBox[
+                   StyleBox[
+                    RowBox[{"P"}], AutoSpacing -> False, ShowAutoStyles -> 
+                    False], $CellContext`P, Editable -> False], "[", 
+                  InterpretationBox[
+                   StyleBox[
+                   "\[Theta]", AutoSpacing -> False, ShowAutoStyles -> False], 
+                   $CellContext`\[Theta][], Editable -> False], "]"}]}]}]],
+           Annotation[#, {2, 2} -> E^(2 $CellContext`\[Lambda][
+                 $CellContext`r[]]) $CellContext`H2[
+               $CellContext`r[]] $CellContext`P[
+               $CellContext`\[Theta][]], "Tooltip"]& ], 
+          TagBox[
+           TooltipBox["0",
+            RowBox[{
+              RowBox[{"{", 
+                RowBox[{"2", ",", "3"}], "}"}], "\[Rule]", "0"}]],
+           Annotation[#, {2, 3} -> 0, "Tooltip"]& ], 
+          TagBox[
+           TooltipBox["0",
+            RowBox[{
+              RowBox[{"{", 
+                RowBox[{"2", ",", "4"}], "}"}], "\[Rule]", "0"}]],
+           Annotation[#, {2, 4} -> 0, "Tooltip"]& ]},
+         {
+          TagBox[
+           TooltipBox["0",
+            RowBox[{
+              RowBox[{"{", 
+                RowBox[{"3", ",", "1"}], "}"}], "\[Rule]", "0"}]],
+           Annotation[#, {3, 1} -> 0, "Tooltip"]& ], 
+          TagBox[
+           TooltipBox["0",
+            RowBox[{
+              RowBox[{"{", 
+                RowBox[{"3", ",", "2"}], "}"}], "\[Rule]", "0"}]],
+           Annotation[#, {3, 2} -> 0, "Tooltip"]& ], 
+          TagBox[
+           TooltipBox[
+            RowBox[{
+             RowBox[{
+              InterpretationBox[
+               StyleBox["k",
+                ShowAutoStyles->False,
+                AutoSpacing->False],
+               $CellContext`k,
+               Editable->False], "[", 
+              InterpretationBox[
+               StyleBox["r",
+                ShowAutoStyles->False,
+                AutoSpacing->False],
+               $CellContext`r[],
+               Editable->False], "]"}], " ", 
+             RowBox[{
+              InterpretationBox[
+               StyleBox["P",
+                ShowAutoStyles->False,
+                AutoSpacing->False],
+               $CellContext`P,
+               Editable->False], "[", 
+              InterpretationBox[
+               StyleBox["\[Theta]",
+                ShowAutoStyles->False,
+                AutoSpacing->False],
+               $CellContext`\[Theta][],
+               Editable->False], "]"}], " ", 
+             SuperscriptBox[
+              InterpretationBox[
+               StyleBox["r",
+                ShowAutoStyles->False,
+                AutoSpacing->False],
+               $CellContext`r[],
+               Editable->False], "2"]}],
+            RowBox[{
+              RowBox[{"{", 
+                RowBox[{"3", ",", "3"}], "}"}], "\[Rule]", 
+              RowBox[{
+                RowBox[{
+                  InterpretationBox[
+                   StyleBox[
+                    RowBox[{"k"}], AutoSpacing -> False, ShowAutoStyles -> 
+                    False], $CellContext`k, Editable -> False], "[", 
+                  InterpretationBox[
+                   StyleBox[
+                   "r", AutoSpacing -> False, ShowAutoStyles -> False], 
+                   $CellContext`r[], Editable -> False], "]"}], " ", 
+                RowBox[{
+                  InterpretationBox[
+                   StyleBox[
+                    RowBox[{"P"}], AutoSpacing -> False, ShowAutoStyles -> 
+                    False], $CellContext`P, Editable -> False], "[", 
+                  InterpretationBox[
+                   StyleBox[
+                   "\[Theta]", AutoSpacing -> False, ShowAutoStyles -> False], 
+                   $CellContext`\[Theta][], Editable -> False], "]"}], " ", 
+                SuperscriptBox[
+                 InterpretationBox[
+                  StyleBox[
+                  "r", AutoSpacing -> False, ShowAutoStyles -> False], 
+                  $CellContext`r[], Editable -> False], "2"]}]}]],
+           Annotation[#, {3, 3} -> $CellContext`k[
+               $CellContext`r[]] $CellContext`P[
+               $CellContext`\[Theta][]] $CellContext`r[]^2, "Tooltip"]& ], 
+          TagBox[
+           TooltipBox["0",
+            RowBox[{
+              RowBox[{"{", 
+                RowBox[{"3", ",", "4"}], "}"}], "\[Rule]", "0"}]],
+           Annotation[#, {3, 4} -> 0, "Tooltip"]& ]},
+         {
+          TagBox[
+           TooltipBox["0",
+            RowBox[{
+              RowBox[{"{", 
+                RowBox[{"4", ",", "1"}], "}"}], "\[Rule]", "0"}]],
+           Annotation[#, {4, 1} -> 0, "Tooltip"]& ], 
+          TagBox[
+           TooltipBox["0",
+            RowBox[{
+              RowBox[{"{", 
+                RowBox[{"4", ",", "2"}], "}"}], "\[Rule]", "0"}]],
+           Annotation[#, {4, 2} -> 0, "Tooltip"]& ], 
+          TagBox[
+           TooltipBox["0",
+            RowBox[{
+              RowBox[{"{", 
+                RowBox[{"4", ",", "3"}], "}"}], "\[Rule]", "0"}]],
+           Annotation[#, {4, 3} -> 0, "Tooltip"]& ], 
+          TagBox[
+           TooltipBox[
+            RowBox[{
+             RowBox[{
+              InterpretationBox[
+               StyleBox["k",
+                ShowAutoStyles->False,
+                AutoSpacing->False],
+               $CellContext`k,
+               Editable->False], "[", 
+              InterpretationBox[
+               StyleBox["r",
+                ShowAutoStyles->False,
+                AutoSpacing->False],
+               $CellContext`r[],
+               Editable->False], "]"}], " ", 
+             RowBox[{
+              InterpretationBox[
+               StyleBox["P",
+                ShowAutoStyles->False,
+                AutoSpacing->False],
+               $CellContext`P,
+               Editable->False], "[", 
+              InterpretationBox[
+               StyleBox["\[Theta]",
+                ShowAutoStyles->False,
+                AutoSpacing->False],
+               $CellContext`\[Theta][],
+               Editable->False], "]"}], " ", 
+             SuperscriptBox[
+              InterpretationBox[
+               StyleBox["r",
+                ShowAutoStyles->False,
+                AutoSpacing->False],
+               $CellContext`r[],
+               Editable->False], "2"], " ", 
+             SuperscriptBox[
+              RowBox[{
+               InterpretationBox[
+                StyleBox["Sin",
+                 ShowAutoStyles->False,
+                 AutoSpacing->False],
+                Sin,
+                Editable->False], "[", 
+               InterpretationBox[
+                StyleBox["\[Theta]",
+                 ShowAutoStyles->False,
+                 AutoSpacing->False],
+                $CellContext`\[Theta][],
+                Editable->False], "]"}], "2"]}],
+            RowBox[{
+              RowBox[{"{", 
+                RowBox[{"4", ",", "4"}], "}"}], "\[Rule]", 
+              RowBox[{
+                RowBox[{
+                  InterpretationBox[
+                   StyleBox[
+                    RowBox[{"k"}], AutoSpacing -> False, ShowAutoStyles -> 
+                    False], $CellContext`k, Editable -> False], "[", 
+                  InterpretationBox[
+                   StyleBox[
+                   "r", AutoSpacing -> False, ShowAutoStyles -> False], 
+                   $CellContext`r[], Editable -> False], "]"}], " ", 
+                RowBox[{
+                  InterpretationBox[
+                   StyleBox[
+                    RowBox[{"P"}], AutoSpacing -> False, ShowAutoStyles -> 
+                    False], $CellContext`P, Editable -> False], "[", 
+                  InterpretationBox[
+                   StyleBox[
+                   "\[Theta]", AutoSpacing -> False, ShowAutoStyles -> False], 
+                   $CellContext`\[Theta][], Editable -> False], "]"}], " ", 
+                SuperscriptBox[
+                 InterpretationBox[
+                  StyleBox[
+                  "r", AutoSpacing -> False, ShowAutoStyles -> False], 
+                  $CellContext`r[], Editable -> False], "2"], " ", 
+                SuperscriptBox[
+                 RowBox[{
+                   InterpretationBox[
+                    StyleBox[
+                    RowBox[{"Sin"}], AutoSpacing -> False, ShowAutoStyles -> 
+                    False], Sin, Editable -> False], "[", 
+                   InterpretationBox[
+                    StyleBox[
+                    "\[Theta]", AutoSpacing -> False, ShowAutoStyles -> 
+                    False], 
+                    $CellContext`\[Theta][], Editable -> False], "]"}], "2"]}]
+              }]],
+           Annotation[#, {4, 4} -> $CellContext`k[
+               $CellContext`r[]] $CellContext`P[
+               $CellContext`\[Theta][]] $CellContext`r[]^2 Sin[
+                $CellContext`\[Theta][]]^2, "Tooltip"]& ]}
+        },
+        AutoDelete->False,
+        GridBoxDividers->{
+         "ColumnsIndexed" -> {1 -> RGBColor[1, 0, 0], 5 -> RGBColor[1, 0, 0]},
+           "RowsIndexed" -> {1 -> RGBColor[1, 0, 0], 5 -> RGBColor[1, 0, 0]}}],
+       FontSize->Small], 
+      StyleBox[GridBox[{
+         {" ", " "},
+         {"a", "b"}
+        },
+        GridBoxSpacings->{"Columns" -> {
+            Offset[0.], {
+             Offset[0.034999999999999996`]}, 
+            Offset[0.]}, "Rows" -> {{
+             Offset[0.]}}}],
+       FontSize->Rational[39, 4]]}
+    },
+    GridBoxAlignment->{"Columns" -> {{Center}}, "Rows" -> {{Center}}},
+    GridBoxSpacings->{"Columns" -> {
+        Offset[0.27999999999999997`], {
+         Offset[0.034999999999999996`]}, 
+        Offset[0.27999999999999997`]}, "Rows" -> {
+        Offset[0.2], {
+         Offset[0.4]}, 
+        Offset[0.2]}}],
+   ShowAutoStyles->False,
+   AutoSpacing->False],
+  xAct`xCoba`CTensor[{{E^(2 $CellContext`\[Nu][
+         $CellContext`r[]]) $CellContext`H0[
+       $CellContext`r[]] $CellContext`P[
+       $CellContext`\[Theta][]], 0, 0, 0}, {0, E^(2 $CellContext`\[Lambda][
+         $CellContext`r[]]) $CellContext`H2[
+       $CellContext`r[]] $CellContext`P[
+       $CellContext`\[Theta][]], 0, 0}, {0, 0, $CellContext`k[
+       $CellContext`r[]] $CellContext`P[
+       $CellContext`\[Theta][]] $CellContext`r[]^2, 0}, {
+    0, 0, 0, $CellContext`k[
+       $CellContext`r[]] $CellContext`P[
+       $CellContext`\[Theta][]] $CellContext`r[]^2 Sin[
+        $CellContext`\[Theta][]]^2}}, {-$CellContext`sc, -$CellContext`sc}, 
+   0][-$CellContext`a, -$CellContext`b],
+  Editable->False]], "Output",
+ CellChangeTimes->{3.9946765830706806`*^9, 3.9946769296637363`*^9, 
+  3.9946775133635445`*^9, 3.9946781341601944`*^9},
+ CellLabel->"Out[21]=",ExpressionUUID->"bb1a3f30-5720-7747-94d0-39b61c438dae"]
+}, Open  ]]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["Set total metric", "Subtitle",
+ CellChangeTimes->{{3.9946762387952633`*^9, 
+  3.994676244095581*^9}},ExpressionUUID->"f6a7ae0f-052e-2744-8841-\
+78077f2e6531"],
+
+Cell[CellGroupData[{
+
+Cell[BoxData[{
+ RowBox[{"g", " ", "=", " ", 
+  RowBox[{
+   RowBox[{"gb", "+", 
+    RowBox[{"\[Epsilon]", " ", "h"}]}], " ", "//", "FullSimplify"}]}], "\[IndentingNewLine]", 
+ RowBox[{"g", "[", 
+  RowBox[{
+   RowBox[{"-", "a"}], ",", 
+   RowBox[{"-", "b"}]}], "]"}]}], "Input",
+ CellChangeTimes->{{3.994676469262762*^9, 3.9946765071460094`*^9}, {
+  3.9946779774168243`*^9, 3.994677995805193*^9}},
+ CellLabel->"In[22]:=",ExpressionUUID->"4c65c5dc-8f78-0d47-a566-595e94cde10f"],
+
+Cell[BoxData[
+ RowBox[{"CTensor", "[", 
+  RowBox[{
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{"{", 
+      RowBox[{
+       RowBox[{
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", 
+          RowBox[{
+           InterpretationBox[
+            StyleBox["\[Nu]",
+             ShowAutoStyles->False,
+             AutoSpacing->False],
+            $CellContext`\[Nu],
+            Editable->False], "[", 
+           InterpretationBox[
+            StyleBox["r",
+             ShowAutoStyles->False,
+             AutoSpacing->False],
+            $CellContext`r[],
+            Editable->False], "]"}]}]], " ", 
+        RowBox[{"(", 
+         RowBox[{
+          RowBox[{"-", "1"}], "+", 
+          RowBox[{
+           InterpretationBox[
+            StyleBox["\[Epsilon]",
+             ShowAutoStyles->False,
+             AutoSpacing->False],
+            $CellContext`\[Epsilon],
+            Editable->False], " ", 
+           RowBox[{
+            InterpretationBox[
+             StyleBox["H0",
+              ShowAutoStyles->False,
+              AutoSpacing->False],
+             $CellContext`H0,
+             Editable->False], "[", 
+            InterpretationBox[
+             StyleBox["r",
+              ShowAutoStyles->False,
+              AutoSpacing->False],
+             $CellContext`r[],
+             Editable->False], "]"}], " ", 
+           RowBox[{
+            InterpretationBox[
+             StyleBox["P",
+              ShowAutoStyles->False,
+              AutoSpacing->False],
+             $CellContext`P,
+             Editable->False], "[", 
+            InterpretationBox[
+             StyleBox["\[Theta]",
+              ShowAutoStyles->False,
+              AutoSpacing->False],
+             $CellContext`\[Theta][],
+             Editable->False], "]"}]}]}], ")"}]}], ",", "0", ",", "0", ",", 
+       "0"}], "}"}], ",", 
+     RowBox[{"{", 
+      RowBox[{"0", ",", 
+       RowBox[{
+        SuperscriptBox["\[ExponentialE]", 
+         RowBox[{"2", " ", 
+          RowBox[{
+           InterpretationBox[
+            StyleBox["\[Lambda]",
+             ShowAutoStyles->False,
+             AutoSpacing->False],
+            $CellContext`\[Lambda],
+            Editable->False], "[", 
+           InterpretationBox[
+            StyleBox["r",
+             ShowAutoStyles->False,
+             AutoSpacing->False],
+            $CellContext`r[],
+            Editable->False], "]"}]}]], " ", 
+        RowBox[{"(", 
+         RowBox[{"1", "+", 
+          RowBox[{
+           InterpretationBox[
+            StyleBox["\[Epsilon]",
+             ShowAutoStyles->False,
+             AutoSpacing->False],
+            $CellContext`\[Epsilon],
+            Editable->False], " ", 
+           RowBox[{
+            InterpretationBox[
+             StyleBox["H2",
+              ShowAutoStyles->False,
+              AutoSpacing->False],
+             $CellContext`H2,
+             Editable->False], "[", 
+            InterpretationBox[
+             StyleBox["r",
+              ShowAutoStyles->False,
+              AutoSpacing->False],
+             $CellContext`r[],
+             Editable->False], "]"}], " ", 
+           RowBox[{
+            InterpretationBox[
+             StyleBox["P",
+              ShowAutoStyles->False,
+              AutoSpacing->False],
+             $CellContext`P,
+             Editable->False], "[", 
+            InterpretationBox[
+             StyleBox["\[Theta]",
+              ShowAutoStyles->False,
+              AutoSpacing->False],
+             $CellContext`\[Theta][],
+             Editable->False], "]"}]}]}], ")"}]}], ",", "0", ",", "0"}], 
+      "}"}], ",", 
+     RowBox[{"{", 
+      RowBox[{"0", ",", "0", ",", 
+       RowBox[{
+        RowBox[{"(", 
+         RowBox[{"1", "+", 
+          RowBox[{
+           InterpretationBox[
+            StyleBox["\[Epsilon]",
+             ShowAutoStyles->False,
+             AutoSpacing->False],
+            $CellContext`\[Epsilon],
+            Editable->False], " ", 
+           RowBox[{
+            InterpretationBox[
+             StyleBox["k",
+              ShowAutoStyles->False,
+              AutoSpacing->False],
+             $CellContext`k,
+             Editable->False], "[", 
+            InterpretationBox[
+             StyleBox["r",
+              ShowAutoStyles->False,
+              AutoSpacing->False],
+             $CellContext`r[],
+             Editable->False], "]"}], " ", 
+           RowBox[{
+            InterpretationBox[
+             StyleBox["P",
+              ShowAutoStyles->False,
+              AutoSpacing->False],
+             $CellContext`P,
+             Editable->False], "[", 
+            InterpretationBox[
+             StyleBox["\[Theta]",
+              ShowAutoStyles->False,
+              AutoSpacing->False],
+             $CellContext`\[Theta][],
+             Editable->False], "]"}]}]}], ")"}], " ", 
+        SuperscriptBox[
+         InterpretationBox[
+          StyleBox["r",
+           ShowAutoStyles->False,
+           AutoSpacing->False],
+          $CellContext`r[],
+          Editable->False], "2"]}], ",", "0"}], "}"}], ",", 
+     RowBox[{"{", 
+      RowBox[{"0", ",", "0", ",", "0", ",", 
+       RowBox[{
+        RowBox[{"(", 
+         RowBox[{"1", "+", 
+          RowBox[{
+           InterpretationBox[
+            StyleBox["\[Epsilon]",
+             ShowAutoStyles->False,
+             AutoSpacing->False],
+            $CellContext`\[Epsilon],
+            Editable->False], " ", 
+           RowBox[{
+            InterpretationBox[
+             StyleBox["k",
+              ShowAutoStyles->False,
+              AutoSpacing->False],
+             $CellContext`k,
+             Editable->False], "[", 
+            InterpretationBox[
+             StyleBox["r",
+              ShowAutoStyles->False,
+              AutoSpacing->False],
+             $CellContext`r[],
+             Editable->False], "]"}], " ", 
+           RowBox[{
+            InterpretationBox[
+             StyleBox["P",
+              ShowAutoStyles->False,
+              AutoSpacing->False],
+             $CellContext`P,
+             Editable->False], "[", 
+            InterpretationBox[
+             StyleBox["\[Theta]",
+              ShowAutoStyles->False,
+              AutoSpacing->False],
+             $CellContext`\[Theta][],
+             Editable->False], "]"}]}]}], ")"}], " ", 
+        SuperscriptBox[
+         InterpretationBox[
+          StyleBox["r",
+           ShowAutoStyles->False,
+           AutoSpacing->False],
+          $CellContext`r[],
+          Editable->False], "2"], " ", 
+        SuperscriptBox[
+         RowBox[{
+          InterpretationBox[
+           StyleBox["Sin",
+            ShowAutoStyles->False,
+            AutoSpacing->False],
+           Sin,
+           Editable->False], "[", 
+          InterpretationBox[
+           StyleBox["\[Theta]",
+            ShowAutoStyles->False,
+            AutoSpacing->False],
+           $CellContext`\[Theta][],
+           Editable->False], "]"}], "2"]}]}], "}"}]}], "}"}], ",", 
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{"-", "sc"}], ",", 
+     RowBox[{"-", "sc"}]}], "}"}], ",", "0"}], "]"}]], "Output",
+ CellChangeTimes->{3.9946766043468876`*^9, 3.9946769330471897`*^9, 
+  3.9946775197879295`*^9, 3.994678019072054*^9, 3.9946781368308773`*^9},
+ CellLabel->"Out[22]=",ExpressionUUID->"5d591ed9-4034-4844-bd65-6c5f45d81842"],
+
+Cell[BoxData[
+ InterpretationBox[
+  StyleBox[GridBox[{
+     {
+      StyleBox[GridBox[{
+         {
+          TagBox[
+           TooltipBox[
+            RowBox[{
+             SuperscriptBox["\[ExponentialE]", 
+              RowBox[{"2", " ", 
+               RowBox[{
+                InterpretationBox[
+                 StyleBox["\[Nu]",
+                  ShowAutoStyles->False,
+                  AutoSpacing->False],
+                 $CellContext`\[Nu],
+                 Editable->False], "[", 
+                InterpretationBox[
+                 StyleBox["r",
+                  ShowAutoStyles->False,
+                  AutoSpacing->False],
+                 $CellContext`r[],
+                 Editable->False], "]"}]}]], " ", 
+             RowBox[{"(", 
+              RowBox[{
+               RowBox[{"-", "1"}], "+", 
+               RowBox[{
+                InterpretationBox[
+                 StyleBox["\[Epsilon]",
+                  ShowAutoStyles->False,
+                  AutoSpacing->False],
+                 $CellContext`\[Epsilon],
+                 Editable->False], " ", 
+                RowBox[{
+                 InterpretationBox[
+                  StyleBox["H0",
+                   ShowAutoStyles->False,
+                   AutoSpacing->False],
+                  $CellContext`H0,
+                  Editable->False], "[", 
+                 InterpretationBox[
+                  StyleBox["r",
+                   ShowAutoStyles->False,
+                   AutoSpacing->False],
+                  $CellContext`r[],
+                  Editable->False], "]"}], " ", 
+                RowBox[{
+                 InterpretationBox[
+                  StyleBox["P",
+                   ShowAutoStyles->False,
+                   AutoSpacing->False],
+                  $CellContext`P,
+                  Editable->False], "[", 
+                 InterpretationBox[
+                  StyleBox["\[Theta]",
+                   ShowAutoStyles->False,
+                   AutoSpacing->False],
+                  $CellContext`\[Theta][],
+                  Editable->False], "]"}]}]}], ")"}]}],
+            RowBox[{
+              RowBox[{"{", 
+                RowBox[{"1", ",", "1"}], "}"}], "\[Rule]", 
+              RowBox[{
+                SuperscriptBox["\[ExponentialE]", 
+                 RowBox[{"2", " ", 
+                   RowBox[{
+                    InterpretationBox[
+                    StyleBox[
+                    RowBox[{"\[Nu]"}], AutoSpacing -> False, ShowAutoStyles -> 
+                    False], $CellContext`\[Nu], Editable -> False], "[", 
+                    InterpretationBox[
+                    StyleBox[
+                    "r", AutoSpacing -> False, ShowAutoStyles -> False], 
+                    $CellContext`r[], Editable -> False], "]"}]}]], " ", 
+                RowBox[{"(", 
+                  RowBox[{
+                    RowBox[{"-", "1"}], "+", 
+                    RowBox[{
+                    InterpretationBox[
+                    StyleBox[
+                    RowBox[{"\[Epsilon]"}], AutoSpacing -> False, 
+                    ShowAutoStyles -> False], $CellContext`\[Epsilon], 
+                    Editable -> False], " ", 
+                    RowBox[{
+                    InterpretationBox[
+                    StyleBox[
+                    RowBox[{"H0"}], AutoSpacing -> False, ShowAutoStyles -> 
+                    False], $CellContext`H0, Editable -> False], "[", 
+                    InterpretationBox[
+                    StyleBox[
+                    "r", AutoSpacing -> False, ShowAutoStyles -> False], 
+                    $CellContext`r[], Editable -> False], "]"}], " ", 
+                    RowBox[{
+                    InterpretationBox[
+                    StyleBox[
+                    RowBox[{"P"}], AutoSpacing -> False, ShowAutoStyles -> 
+                    False], $CellContext`P, Editable -> False], "[", 
+                    InterpretationBox[
+                    StyleBox[
+                    "\[Theta]", AutoSpacing -> False, ShowAutoStyles -> 
+                    False], 
+                    $CellContext`\[Theta][], Editable -> False], "]"}]}]}], 
+                  ")"}]}]}]],
+           Annotation[#, {1, 1} -> E^(2 $CellContext`\[Nu][
+                 $CellContext`r[]]) (-1 + $CellContext`\[Epsilon] \
+$CellContext`H0[
+                 $CellContext`r[]] $CellContext`P[
+                 $CellContext`\[Theta][]]), "Tooltip"]& ], 
+          TagBox[
+           TooltipBox["0",
+            RowBox[{
+              RowBox[{"{", 
+                RowBox[{"1", ",", "2"}], "}"}], "\[Rule]", "0"}]],
+           Annotation[#, {1, 2} -> 0, "Tooltip"]& ], 
+          TagBox[
+           TooltipBox["0",
+            RowBox[{
+              RowBox[{"{", 
+                RowBox[{"1", ",", "3"}], "}"}], "\[Rule]", "0"}]],
+           Annotation[#, {1, 3} -> 0, "Tooltip"]& ], 
+          TagBox[
+           TooltipBox["0",
+            RowBox[{
+              RowBox[{"{", 
+                RowBox[{"1", ",", "4"}], "}"}], "\[Rule]", "0"}]],
+           Annotation[#, {1, 4} -> 0, "Tooltip"]& ]},
+         {
+          TagBox[
+           TooltipBox["0",
+            RowBox[{
+              RowBox[{"{", 
+                RowBox[{"2", ",", "1"}], "}"}], "\[Rule]", "0"}]],
+           Annotation[#, {2, 1} -> 0, "Tooltip"]& ], 
+          TagBox[
+           TooltipBox[
+            RowBox[{
+             SuperscriptBox["\[ExponentialE]", 
+              RowBox[{"2", " ", 
+               RowBox[{
+                InterpretationBox[
+                 StyleBox["\[Lambda]",
+                  ShowAutoStyles->False,
+                  AutoSpacing->False],
+                 $CellContext`\[Lambda],
+                 Editable->False], "[", 
+                InterpretationBox[
+                 StyleBox["r",
+                  ShowAutoStyles->False,
+                  AutoSpacing->False],
+                 $CellContext`r[],
+                 Editable->False], "]"}]}]], " ", 
+             RowBox[{"(", 
+              RowBox[{"1", "+", 
+               RowBox[{
+                InterpretationBox[
+                 StyleBox["\[Epsilon]",
+                  ShowAutoStyles->False,
+                  AutoSpacing->False],
+                 $CellContext`\[Epsilon],
+                 Editable->False], " ", 
+                RowBox[{
+                 InterpretationBox[
+                  StyleBox["H2",
+                   ShowAutoStyles->False,
+                   AutoSpacing->False],
+                  $CellContext`H2,
+                  Editable->False], "[", 
+                 InterpretationBox[
+                  StyleBox["r",
+                   ShowAutoStyles->False,
+                   AutoSpacing->False],
+                  $CellContext`r[],
+                  Editable->False], "]"}], " ", 
+                RowBox[{
+                 InterpretationBox[
+                  StyleBox["P",
+                   ShowAutoStyles->False,
+                   AutoSpacing->False],
+                  $CellContext`P,
+                  Editable->False], "[", 
+                 InterpretationBox[
+                  StyleBox["\[Theta]",
+                   ShowAutoStyles->False,
+                   AutoSpacing->False],
+                  $CellContext`\[Theta][],
+                  Editable->False], "]"}]}]}], ")"}]}],
+            RowBox[{
+              RowBox[{"{", 
+                RowBox[{"2", ",", "2"}], "}"}], "\[Rule]", 
+              RowBox[{
+                SuperscriptBox["\[ExponentialE]", 
+                 RowBox[{"2", " ", 
+                   RowBox[{
+                    InterpretationBox[
+                    StyleBox[
+                    RowBox[{"\[Lambda]"}], AutoSpacing -> False, 
+                    ShowAutoStyles -> False], $CellContext`\[Lambda], 
+                    Editable -> False], "[", 
+                    InterpretationBox[
+                    StyleBox[
+                    "r", AutoSpacing -> False, ShowAutoStyles -> False], 
+                    $CellContext`r[], Editable -> False], "]"}]}]], " ", 
+                RowBox[{"(", 
+                  RowBox[{"1", "+", 
+                    RowBox[{
+                    InterpretationBox[
+                    StyleBox[
+                    RowBox[{"\[Epsilon]"}], AutoSpacing -> False, 
+                    ShowAutoStyles -> False], $CellContext`\[Epsilon], 
+                    Editable -> False], " ", 
+                    RowBox[{
+                    InterpretationBox[
+                    StyleBox[
+                    RowBox[{"H2"}], AutoSpacing -> False, ShowAutoStyles -> 
+                    False], $CellContext`H2, Editable -> False], "[", 
+                    InterpretationBox[
+                    StyleBox[
+                    "r", AutoSpacing -> False, ShowAutoStyles -> False], 
+                    $CellContext`r[], Editable -> False], "]"}], " ", 
+                    RowBox[{
+                    InterpretationBox[
+                    StyleBox[
+                    RowBox[{"P"}], AutoSpacing -> False, ShowAutoStyles -> 
+                    False], $CellContext`P, Editable -> False], "[", 
+                    InterpretationBox[
+                    StyleBox[
+                    "\[Theta]", AutoSpacing -> False, ShowAutoStyles -> 
+                    False], 
+                    $CellContext`\[Theta][], Editable -> False], "]"}]}]}], 
+                  ")"}]}]}]],
+           Annotation[#, {2, 2} -> E^(2 $CellContext`\[Lambda][
+                 $CellContext`r[]]) (
+              1 + $CellContext`\[Epsilon] $CellContext`H2[
+                 $CellContext`r[]] $CellContext`P[
+                 $CellContext`\[Theta][]]), "Tooltip"]& ], 
+          TagBox[
+           TooltipBox["0",
+            RowBox[{
+              RowBox[{"{", 
+                RowBox[{"2", ",", "3"}], "}"}], "\[Rule]", "0"}]],
+           Annotation[#, {2, 3} -> 0, "Tooltip"]& ], 
+          TagBox[
+           TooltipBox["0",
+            RowBox[{
+              RowBox[{"{", 
+                RowBox[{"2", ",", "4"}], "}"}], "\[Rule]", "0"}]],
+           Annotation[#, {2, 4} -> 0, "Tooltip"]& ]},
+         {
+          TagBox[
+           TooltipBox["0",
+            RowBox[{
+              RowBox[{"{", 
+                RowBox[{"3", ",", "1"}], "}"}], "\[Rule]", "0"}]],
+           Annotation[#, {3, 1} -> 0, "Tooltip"]& ], 
+          TagBox[
+           TooltipBox["0",
+            RowBox[{
+              RowBox[{"{", 
+                RowBox[{"3", ",", "2"}], "}"}], "\[Rule]", "0"}]],
+           Annotation[#, {3, 2} -> 0, "Tooltip"]& ], 
+          TagBox[
+           TooltipBox[
+            RowBox[{
+             RowBox[{"(", 
+              RowBox[{"1", "+", 
+               RowBox[{
+                InterpretationBox[
+                 StyleBox["\[Epsilon]",
+                  ShowAutoStyles->False,
+                  AutoSpacing->False],
+                 $CellContext`\[Epsilon],
+                 Editable->False], " ", 
+                RowBox[{
+                 InterpretationBox[
+                  StyleBox["k",
+                   ShowAutoStyles->False,
+                   AutoSpacing->False],
+                  $CellContext`k,
+                  Editable->False], "[", 
+                 InterpretationBox[
+                  StyleBox["r",
+                   ShowAutoStyles->False,
+                   AutoSpacing->False],
+                  $CellContext`r[],
+                  Editable->False], "]"}], " ", 
+                RowBox[{
+                 InterpretationBox[
+                  StyleBox["P",
+                   ShowAutoStyles->False,
+                   AutoSpacing->False],
+                  $CellContext`P,
+                  Editable->False], "[", 
+                 InterpretationBox[
+                  StyleBox["\[Theta]",
+                   ShowAutoStyles->False,
+                   AutoSpacing->False],
+                  $CellContext`\[Theta][],
+                  Editable->False], "]"}]}]}], ")"}], " ", 
+             SuperscriptBox[
+              InterpretationBox[
+               StyleBox["r",
+                ShowAutoStyles->False,
+                AutoSpacing->False],
+               $CellContext`r[],
+               Editable->False], "2"]}],
+            RowBox[{
+              RowBox[{"{", 
+                RowBox[{"3", ",", "3"}], "}"}], "\[Rule]", 
+              RowBox[{
+                RowBox[{"(", 
+                  RowBox[{"1", "+", 
+                    RowBox[{
+                    InterpretationBox[
+                    StyleBox[
+                    RowBox[{"\[Epsilon]"}], AutoSpacing -> False, 
+                    ShowAutoStyles -> False], $CellContext`\[Epsilon], 
+                    Editable -> False], " ", 
+                    RowBox[{
+                    InterpretationBox[
+                    StyleBox[
+                    RowBox[{"k"}], AutoSpacing -> False, ShowAutoStyles -> 
+                    False], $CellContext`k, Editable -> False], "[", 
+                    InterpretationBox[
+                    StyleBox[
+                    "r", AutoSpacing -> False, ShowAutoStyles -> False], 
+                    $CellContext`r[], Editable -> False], "]"}], " ", 
+                    RowBox[{
+                    InterpretationBox[
+                    StyleBox[
+                    RowBox[{"P"}], AutoSpacing -> False, ShowAutoStyles -> 
+                    False], $CellContext`P, Editable -> False], "[", 
+                    InterpretationBox[
+                    StyleBox[
+                    "\[Theta]", AutoSpacing -> False, ShowAutoStyles -> 
+                    False], 
+                    $CellContext`\[Theta][], Editable -> False], "]"}]}]}], 
+                  ")"}], " ", 
+                SuperscriptBox[
+                 InterpretationBox[
+                  StyleBox[
+                  "r", AutoSpacing -> False, ShowAutoStyles -> False], 
+                  $CellContext`r[], Editable -> False], "2"]}]}]],
+           Annotation[#, {3, 3} -> (1 + $CellContext`\[Epsilon] $CellContext`k[
+                 $CellContext`r[]] $CellContext`P[
+                 $CellContext`\[Theta][]]) $CellContext`r[]^2, "Tooltip"]& ], 
+          TagBox[
+           TooltipBox["0",
+            RowBox[{
+              RowBox[{"{", 
+                RowBox[{"3", ",", "4"}], "}"}], "\[Rule]", "0"}]],
+           Annotation[#, {3, 4} -> 0, "Tooltip"]& ]},
+         {
+          TagBox[
+           TooltipBox["0",
+            RowBox[{
+              RowBox[{"{", 
+                RowBox[{"4", ",", "1"}], "}"}], "\[Rule]", "0"}]],
+           Annotation[#, {4, 1} -> 0, "Tooltip"]& ], 
+          TagBox[
+           TooltipBox["0",
+            RowBox[{
+              RowBox[{"{", 
+                RowBox[{"4", ",", "2"}], "}"}], "\[Rule]", "0"}]],
+           Annotation[#, {4, 2} -> 0, "Tooltip"]& ], 
+          TagBox[
+           TooltipBox["0",
+            RowBox[{
+              RowBox[{"{", 
+                RowBox[{"4", ",", "3"}], "}"}], "\[Rule]", "0"}]],
+           Annotation[#, {4, 3} -> 0, "Tooltip"]& ], 
+          TagBox[
+           TooltipBox[
+            RowBox[{
+             RowBox[{"(", 
+              RowBox[{"1", "+", 
+               RowBox[{
+                InterpretationBox[
+                 StyleBox["\[Epsilon]",
+                  ShowAutoStyles->False,
+                  AutoSpacing->False],
+                 $CellContext`\[Epsilon],
+                 Editable->False], " ", 
+                RowBox[{
+                 InterpretationBox[
+                  StyleBox["k",
+                   ShowAutoStyles->False,
+                   AutoSpacing->False],
+                  $CellContext`k,
+                  Editable->False], "[", 
+                 InterpretationBox[
+                  StyleBox["r",
+                   ShowAutoStyles->False,
+                   AutoSpacing->False],
+                  $CellContext`r[],
+                  Editable->False], "]"}], " ", 
+                RowBox[{
+                 InterpretationBox[
+                  StyleBox["P",
+                   ShowAutoStyles->False,
+                   AutoSpacing->False],
+                  $CellContext`P,
+                  Editable->False], "[", 
+                 InterpretationBox[
+                  StyleBox["\[Theta]",
+                   ShowAutoStyles->False,
+                   AutoSpacing->False],
+                  $CellContext`\[Theta][],
+                  Editable->False], "]"}]}]}], ")"}], " ", 
+             SuperscriptBox[
+              InterpretationBox[
+               StyleBox["r",
+                ShowAutoStyles->False,
+                AutoSpacing->False],
+               $CellContext`r[],
+               Editable->False], "2"], " ", 
+             SuperscriptBox[
+              RowBox[{
+               InterpretationBox[
+                StyleBox["Sin",
+                 ShowAutoStyles->False,
+                 AutoSpacing->False],
+                Sin,
+                Editable->False], "[", 
+               InterpretationBox[
+                StyleBox["\[Theta]",
+                 ShowAutoStyles->False,
+                 AutoSpacing->False],
+                $CellContext`\[Theta][],
+                Editable->False], "]"}], "2"]}],
+            RowBox[{
+              RowBox[{"{", 
+                RowBox[{"4", ",", "4"}], "}"}], "\[Rule]", 
+              RowBox[{
+                RowBox[{"(", 
+                  RowBox[{"1", "+", 
+                    RowBox[{
+                    InterpretationBox[
+                    StyleBox[
+                    RowBox[{"\[Epsilon]"}], AutoSpacing -> False, 
+                    ShowAutoStyles -> False], $CellContext`\[Epsilon], 
+                    Editable -> False], " ", 
+                    RowBox[{
+                    InterpretationBox[
+                    StyleBox[
+                    RowBox[{"k"}], AutoSpacing -> False, ShowAutoStyles -> 
+                    False], $CellContext`k, Editable -> False], "[", 
+                    InterpretationBox[
+                    StyleBox[
+                    "r", AutoSpacing -> False, ShowAutoStyles -> False], 
+                    $CellContext`r[], Editable -> False], "]"}], " ", 
+                    RowBox[{
+                    InterpretationBox[
+                    StyleBox[
+                    RowBox[{"P"}], AutoSpacing -> False, ShowAutoStyles -> 
+                    False], $CellContext`P, Editable -> False], "[", 
+                    InterpretationBox[
+                    StyleBox[
+                    "\[Theta]", AutoSpacing -> False, ShowAutoStyles -> 
+                    False], 
+                    $CellContext`\[Theta][], Editable -> False], "]"}]}]}], 
+                  ")"}], " ", 
+                SuperscriptBox[
+                 InterpretationBox[
+                  StyleBox[
+                  "r", AutoSpacing -> False, ShowAutoStyles -> False], 
+                  $CellContext`r[], Editable -> False], "2"], " ", 
+                SuperscriptBox[
+                 RowBox[{
+                   InterpretationBox[
+                    StyleBox[
+                    RowBox[{"Sin"}], AutoSpacing -> False, ShowAutoStyles -> 
+                    False], Sin, Editable -> False], "[", 
+                   InterpretationBox[
+                    StyleBox[
+                    "\[Theta]", AutoSpacing -> False, ShowAutoStyles -> 
+                    False], 
+                    $CellContext`\[Theta][], Editable -> False], "]"}], 
+                 "2"]}]}]],
+           Annotation[#, {4, 4} -> (1 + $CellContext`\[Epsilon] $CellContext`k[
+                 $CellContext`r[]] $CellContext`P[
+                 $CellContext`\[Theta][]]) $CellContext`r[]^2 Sin[
+                $CellContext`\[Theta][]]^2, "Tooltip"]& ]}
+        },
+        AutoDelete->False,
+        GridBoxDividers->{
+         "ColumnsIndexed" -> {1 -> RGBColor[1, 0, 0], 5 -> RGBColor[1, 0, 0]},
+           "RowsIndexed" -> {1 -> RGBColor[1, 0, 0], 5 -> RGBColor[1, 0, 0]}}],
+       FontSize->Small], 
+      StyleBox[GridBox[{
+         {" ", " "},
+         {"a", "b"}
+        },
+        GridBoxSpacings->{"Columns" -> {
+            Offset[0.], {
+             Offset[0.034999999999999996`]}, 
+            Offset[0.]}, "Rows" -> {{
+             Offset[0.]}}}],
+       FontSize->Rational[39, 4]]}
+    },
+    GridBoxAlignment->{"Columns" -> {{Center}}, "Rows" -> {{Center}}},
+    GridBoxSpacings->{"Columns" -> {
+        Offset[0.27999999999999997`], {
+         Offset[0.034999999999999996`]}, 
+        Offset[0.27999999999999997`]}, "Rows" -> {
+        Offset[0.2], {
+         Offset[0.4]}, 
+        Offset[0.2]}}],
+   ShowAutoStyles->False,
+   AutoSpacing->False],
+  xAct`xCoba`CTensor[{{E^(2 $CellContext`\[Nu][
+         $CellContext`r[]]) (-1 + $CellContext`\[Epsilon] $CellContext`H0[
+         $CellContext`r[]] $CellContext`P[
+         $CellContext`\[Theta][]]), 0, 0, 0}, {0, E^(2 $CellContext`\[Lambda][
+         $CellContext`r[]]) (1 + $CellContext`\[Epsilon] $CellContext`H2[
+         $CellContext`r[]] $CellContext`P[
+         $CellContext`\[Theta][]]), 0, 0}, {
+    0, 0, (1 + $CellContext`\[Epsilon] $CellContext`k[
+         $CellContext`r[]] $CellContext`P[
+         $CellContext`\[Theta][]]) $CellContext`r[]^2, 0}, {
+    0, 0, 0, (1 + $CellContext`\[Epsilon] $CellContext`k[
+         $CellContext`r[]] $CellContext`P[
+         $CellContext`\[Theta][]]) $CellContext`r[]^2 Sin[
+        $CellContext`\[Theta][]]^2}}, {-$CellContext`sc, -$CellContext`sc}, 
+   0][-$CellContext`a, -$CellContext`b],
+  Editable->False]], "Output",
+ CellChangeTimes->{3.9946766043468876`*^9, 3.9946769330471897`*^9, 
+  3.9946775197879295`*^9, 3.994678019072054*^9, 3.9946781368711567`*^9},
+ CellLabel->"Out[23]=",ExpressionUUID->"0b008748-1003-d74d-98e8-be17d28f423f"]
+}, Open  ]],
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"SetCMetric", "[", 
+   RowBox[{"g", ",", " ", "sc", ",", " ", 
+    RowBox[{"SignatureOfMetric", " ", "->", " ", 
+     RowBox[{"{", 
+      RowBox[{"3", ",", "1", ",", "0"}], "}"}]}]}], "]"}], ";"}]], "Input",
+ CellChangeTimes->{{3.9946766738613834`*^9, 3.994676674372179*^9}},
+ CellLabel->"In[24]:=",ExpressionUUID->"c173e5a2-294e-0145-b89e-266e1ef14f1f"]
+}, Open  ]],
+
+Cell[CellGroupData[{
+
+Cell["Field eqns", "Subtitle",
+ CellChangeTimes->{{3.9946770168557987`*^9, 
+  3.9946770241036377`*^9}},ExpressionUUID->"df65e0b5-2af3-fb44-a8a6-\
+9ee6d3af14a9"],
+
+Cell[BoxData[
+ RowBox[{
+  RowBox[{"MetricCompute", "[", 
+   RowBox[{"g", ",", "sc", ",", "Einstein"}], "]"}], ";"}]], "Input",
+ CellChangeTimes->{{3.9946770304335537`*^9, 3.9946770744812183`*^9}, 
+   3.994678221442028*^9, {3.9946782878152847`*^9, 3.9946782886231785`*^9}},
+ CellLabel->"In[25]:=",ExpressionUUID->"8bf0495a-f34a-a242-a74e-bacf7d144f6f"],
+
+Cell[BoxData[{
+ RowBox[{
+  RowBox[{"cd", "=", 
+   RowBox[{"CovDOfMetric", "[", "g", "]"}]}], ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"G", " ", "=", " ", 
+   RowBox[{"Einstein", "[", "cd", "]"}]}], ";"}], "\[IndentingNewLine]", 
+ RowBox[{"G", "[", 
+  RowBox[{"a", ",", "b"}], "]"}]}], "Input",ExpressionUUID->"350f6567-aceb-\
+884a-9dc4-a5d6c1087799"]
+}, Open  ]]
+},
+WindowSize->{1141.2, 579.6},
+WindowMargins->{{0, Automatic}, {Automatic, 0}},
+FrontEndVersion->"14.2 for Microsoft Windows (64-bit) (December 26, 2024)",
+StyleDefinitions->"Default.nb",
+ExpressionUUID->"ff6c3f99-d2cf-734e-81a8-c5832c9785a2"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[CellGroupData[{
+Cell[576, 22, 193, 3, 47, "Input",ExpressionUUID->"0c7e1e04-50eb-1344-8f2f-65e01270a4cb"],
+Cell[CellGroupData[{
+Cell[794, 29, 366, 7, 22, "Print",ExpressionUUID->"3565e84d-012a-8a45-8f97-21b88223188d"],
+Cell[1163, 38, 633, 13, 22, "Print",ExpressionUUID->"e36f45d2-2bba-4a4b-bbd8-59707e6d92e7"],
+Cell[1799, 53, 387, 7, 22, "Print",ExpressionUUID->"c70c4d09-bfab-b94f-9c33-fd2c0ecfa2b3"],
+Cell[2189, 62, 346, 6, 22, "Print",ExpressionUUID->"4b58a069-f56b-ab45-9175-f470a952daad"],
+Cell[2538, 70, 327, 6, 22, "Print",ExpressionUUID->"6eab98be-d7bc-0743-ad85-18298b1cab55"],
+Cell[2868, 78, 366, 7, 22, "Print",ExpressionUUID->"661237f1-dc3e-6f43-a14f-5ef8dfb286bd"],
+Cell[3237, 87, 636, 14, 22, "Print",ExpressionUUID->"02435fc0-2b00-2241-b183-1f9a10aed627"],
+Cell[3876, 103, 387, 7, 22, "Print",ExpressionUUID->"7d586821-3c0c-ae41-89e9-d56dc80758ed"],
+Cell[4266, 112, 364, 7, 22, "Print",ExpressionUUID->"3629936c-58c5-4b4a-a15d-a136977468e1"],
+Cell[4633, 121, 521, 9, 39, "Print",ExpressionUUID->"7e03027b-986d-cf41-95df-e68780256785"],
+Cell[5157, 132, 364, 7, 22, "Print",ExpressionUUID->"2d9c9444-ee94-9c46-8f11-8c119ee0a98d"],
+Cell[5524, 141, 366, 7, 22, "Print",ExpressionUUID->"617fd382-6ca8-7249-924e-11150c3a8539"],
+Cell[5893, 150, 629, 13, 22, "Print",ExpressionUUID->"80c2563d-bfd4-ca4f-9fc8-daa96ae3f4b2"],
+Cell[6525, 165, 405, 7, 22, "Print",ExpressionUUID->"efc77f02-5e41-c645-aaaf-0c66128b43b5"],
+Cell[6933, 174, 364, 7, 22, "Print",ExpressionUUID->"9d88ad0f-7016-354e-934e-7e8904e7539f"],
+Cell[7300, 183, 519, 9, 39, "Print",ExpressionUUID->"ceb3735e-aef1-164b-a9e5-46086f68234b"],
+Cell[7822, 194, 366, 7, 22, "Print",ExpressionUUID->"2884d62b-dad2-7445-bc58-987b04f7ef2a"]
+}, Open  ]]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[8237, 207, 1419, 36, 123, "Input",ExpressionUUID->"1142b8c0-2191-8a46-b32f-e0c0d4f6bb35"],
+Cell[CellGroupData[{
+Cell[9681, 247, 700, 15, 22, "Print",ExpressionUUID->"a75a1ece-c170-a040-af82-5f40ce196cc9"],
+Cell[10384, 264, 708, 15, 22, "Print",ExpressionUUID->"d2f672f1-3c67-d341-b637-080c3a107df4"],
+Cell[11095, 281, 686, 15, 22, "Print",ExpressionUUID->"204cfd7c-eb2a-c847-af7f-a45349587232"],
+Cell[11784, 298, 740, 16, 22, "Print",ExpressionUUID->"1345b36a-8e13-a54a-b40a-54566b249c53"],
+Cell[12527, 316, 738, 16, 22, "Print",ExpressionUUID->"abbb352a-040f-ae40-a061-b041bc8469ea"],
+Cell[13268, 334, 754, 16, 22, "Print",ExpressionUUID->"31ea1600-f353-ea46-9792-25a8f5e1c7bd"],
+Cell[14025, 352, 748, 16, 22, "Print",ExpressionUUID->"81729a85-691c-c94e-a505-f88766aa9ad6"],
+Cell[14776, 370, 698, 15, 22, "Print",ExpressionUUID->"baffb4d0-5b09-2743-acc6-7c687918c478"],
+Cell[15477, 387, 716, 15, 22, "Print",ExpressionUUID->"5313e134-f0cd-0445-b348-faf20f58b22d"],
+Cell[16196, 404, 861, 19, 22, "Print",ExpressionUUID->"45294df5-b3c3-3446-be21-f7cac82ab272"],
+Cell[17060, 425, 870, 19, 22, "Print",ExpressionUUID->"493a4cc5-1fba-2947-b804-3662b3557199"],
+Cell[17933, 446, 728, 16, 22, "Print",ExpressionUUID->"572b0d90-efb5-174c-acd6-535200e0b0f1"],
+Cell[18664, 464, 786, 17, 22, "Print",ExpressionUUID->"14303566-671e-324e-9101-de39ee5f1083"],
+Cell[19453, 483, 908, 20, 22, "Print",ExpressionUUID->"07a1b0f2-cffc-b441-bc4b-9cf2da33458b"],
+Cell[20364, 505, 926, 21, 22, "Print",ExpressionUUID->"54bc059d-917a-c34c-ae87-46cda03c6f10"],
+Cell[21293, 528, 954, 21, 22, "Print",ExpressionUUID->"a8ff9e04-e944-c148-a2e6-162b5ad42952"],
+Cell[22250, 551, 868, 19, 22, "Print",ExpressionUUID->"895867e0-695b-e848-9369-a10ec3f5c703"],
+Cell[23121, 572, 880, 18, 22, "Print",ExpressionUUID->"626a4b5b-496f-7b42-9a24-8476ed5b05aa"],
+Cell[24004, 592, 969, 22, 22, "Print",ExpressionUUID->"95032433-1612-f249-aab7-7261d9b0de90"]
+}, Open  ]]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[25022, 620, 161, 3, 52, "Subtitle",ExpressionUUID->"414c5cb3-c435-124c-9990-feee2523ef7d"],
+Cell[CellGroupData[{
+Cell[25208, 627, 855, 18, 142, "Input",ExpressionUUID->"e33b8da4-d46a-a64f-9e47-4dacabe48ff2"],
+Cell[CellGroupData[{
+Cell[26088, 649, 693, 15, 22, "Print",ExpressionUUID->"0639bae5-c35e-c94b-ba8e-83d350d0c942"],
+Cell[26784, 666, 683, 15, 22, "Print",ExpressionUUID->"67663ca1-e992-4a43-b3e3-7ce156dd8512"],
+Cell[27470, 683, 693, 15, 22, "Print",ExpressionUUID->"c4b88d18-cef3-4741-a75a-0f1c9244f0e3"],
+Cell[28166, 700, 675, 14, 22, "Print",ExpressionUUID->"9171d7fd-13e7-0a48-bda7-d224f14fa398"],
+Cell[28844, 716, 673, 14, 22, "Print",ExpressionUUID->"9555192c-322b-8c41-b157-ba3931f5c371"],
+Cell[29520, 732, 673, 14, 22, "Print",ExpressionUUID->"e32ac53c-8fee-db40-8f39-f469815ee3ef"],
+Cell[30196, 748, 671, 14, 22, "Print",ExpressionUUID->"615fbfb1-9bb1-734e-8456-04eed407872d"]
+}, Open  ]]
+}, Open  ]]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[30928, 769, 171, 3, 52, "Subtitle",ExpressionUUID->"7a21a151-539a-4743-bc0d-c5ea6b6f35fd"],
+Cell[CellGroupData[{
+Cell[31124, 776, 1663, 48, 66, "Input",ExpressionUUID->"c45b62d7-104b-6842-a0ba-610b9ac4de58"],
+Cell[32790, 826, 9492, 250, 78, "Output",ExpressionUUID->"5a64c67d-c69f-7c47-91e3-2d7868eb3cb2"]
+}, Open  ]]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[42331, 1082, 166, 3, 52, "Subtitle",ExpressionUUID->"a201237f-0538-8c41-9064-c8838ad7628a"],
+Cell[CellGroupData[{
+Cell[42522, 1089, 2331, 65, 85, "Input",ExpressionUUID->"91ef60cd-588f-b644-8b0c-e14d47d42ca3"],
+Cell[44856, 1156, 17684, 447, 78, "Output",ExpressionUUID->"bb1a3f30-5720-7747-94d0-39b61c438dae"]
+}, Open  ]]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[62589, 1609, 164, 3, 52, "Subtitle",ExpressionUUID->"f6a7ae0f-052e-2744-8841-78077f2e6531"],
+Cell[CellGroupData[{
+Cell[62778, 1616, 474, 11, 47, "Input",ExpressionUUID->"4c65c5dc-8f78-0d47-a566-595e94cde10f"],
+Cell[63255, 1629, 7259, 224, 56, "Output",ExpressionUUID->"5d591ed9-4034-4844-bd65-6c5f45d81842"],
+Cell[70517, 1855, 21416, 528, 78, "Output",ExpressionUUID->"0b008748-1003-d74d-98e8-be17d28f423f"]
+}, Open  ]],
+Cell[91948, 2386, 388, 8, 28, "Input",ExpressionUUID->"c173e5a2-294e-0145-b89e-266e1ef14f1f"]
+}, Open  ]],
+Cell[CellGroupData[{
+Cell[92373, 2399, 160, 3, 52, "Subtitle",ExpressionUUID->"df65e0b5-2af3-fb44-a8a6-9ee6d3af14a9"],
+Cell[92536, 2404, 351, 6, 28, "Input",ExpressionUUID->"8bf0495a-f34a-a242-a74e-bacf7d144f6f"],
+Cell[92890, 2412, 360, 9, 66, "Input",ExpressionUUID->"350f6567-aceb-884a-9dc4-a5d6c1087799"]
+}, Open  ]]
+}
+]
+*)
+
